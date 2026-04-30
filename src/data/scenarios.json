@@ -1,0 +1,201 @@
+{
+  "scenarios": [
+    {
+      "id": "coke-launch",
+      "name": "Coca-Cola Lychee — New Flavor Launch",
+      "category": "Brand Launch",
+      "stimulus": "Coca-Cola is launching a new limited-edition flavor: Lychee Coke. Pink-tinted bottle, summer campaign, $2.99 USD / ¥6.5 / ₹40 per 250ml. Marketing leans into Asian fruit-flavor heritage. Available initially in Tier-1 cities only.",
+      "goal": "Brand Reputation",
+      "icon": "🥤",
+      "dimensions": ["country"],
+      "regions": ["china", "usa", "india"]
+    },
+    {
+      "id": "tesla-price",
+      "name": "Tesla Model Y — Price Cut Announcement",
+      "category": "Pricing",
+      "stimulus": "Tesla announces a $5,000 USD / ¥30,000 / ₹3 lakh price cut on the Model Y, effective immediately across all configurations. Existing-buyer rebate not offered. Statement cites 'increased manufacturing efficiency and competitive positioning'.",
+      "goal": "Pricing Test",
+      "icon": "🚗",
+      "dimensions": ["country"],
+      "regions": ["china", "usa", "india"]
+    },
+    {
+      "id": "olympic-ad",
+      "name": "Nike — Olympic Spirit Campaign",
+      "category": "Brand Campaign",
+      "stimulus": "Nike releases a 90-second Olympic-themed ad. Real athletes, no celebrities. Authentic local-language voiceovers. Closing line: 'Greatness has no nationality. Just dedication.' Apparel collection drops day-of.",
+      "goal": "Brand Campaign",
+      "icon": "🏅",
+      "dimensions": ["country"],
+      "regions": ["china", "usa", "india"]
+    },
+    {
+      "id": "schwarz-co2",
+      "name": "Schwarz Group — 2025 CO₂ Emissions Report",
+      "category": "Corporate Communications",
+      "stimulus": "Schwarz Group (parent of Lidl + Kaufland) publishes its 2025 CO₂ Emissions Report tomorrow. The report includes Scope 1, 2, and 3 emissions disclosure, 2024 progress data, and forward-looking 2028 reduction targets. Independent audit pending. Press, employees, talent market, and supplier base will all see it simultaneously.",
+      "goal": "Brand Reputation",
+      "icon": "🌍",
+      "dimensions": ["region", "stakeholder"],
+      "regions": ["germany", "eu", "us-corporate", "emerging"],
+      "stakeholders": ["consumer", "employee", "talent", "partner", "press", "regulator", "investor", "ngo"],
+      "personaName": "Olivia Becker",
+      "personaRole": "Senior Brand Manager, Schwarz Group",
+      "detectedTone": "transparent",
+      "toneSignals": {
+        "transparent": 87,
+        "defensive": 9,
+        "optimistic": 64,
+        "bold": 42
+      },
+      "agentReasoning": {
+        "intro": "I read the Schwarz Group 2025 CO₂ report. It's a 50-page voluntary disclosure covering Scope 1-3 with a 2028 reduction target — significant for a private European retailer. Here's where this announcement will land hardest.",
+        "markets": {
+          "germany": { "priority": "HIGH", "reason": "HQ market. Largest reputational exposure. 1,200 stores, 15k corporate employees, all national press will cover. Greenwashing risk is loudest here." },
+          "eu": { "priority": "HIGH", "reason": "Brussels institutional audience: regulators, NGO coalitions, ESG investors. Pre-CSRD framing makes this a policy-relevant story." },
+          "us-corporate": { "priority": "MEDIUM", "reason": "Limited consumer reach (Lidl US small footprint), but US ESG analyst + sustainability-talent communities will benchmark this against Walmart/Costco disclosures." },
+          "emerging": { "priority": "LOW", "reason": "Low awareness in BR/MX/ID/ZA, but supplier networks + comparative climate journalism create a niche channel. Worth monitoring not pushing." }
+        },
+        "audiences": {
+          "consumer": { "priority": "HIGH", "reason": "Drives Lidl/Kaufland purchase intent in core European markets. Greenwashing skepticism is the loudest signal." },
+          "employee": { "priority": "HIGH", "reason": "15k+ corporate + 350k store employees globally. Internal morale + 'what changes for me Monday' gap is unaddressed." },
+          "press": { "priority": "HIGH", "reason": "Climate journalism beat will frame the public narrative for 2-4 weeks. Audit-roadmap question is the lead." },
+          "regulator": { "priority": "HIGH", "reason": "EU Commission + Bundestag will reference this in upcoming CSRD guidance. Strong relationship-building moment." },
+          "investor": { "priority": "HIGH", "reason": "DWS, BlackRock ESG funds will reweight Schwarz exposure. Direct ESG-rating impact." },
+          "ngo": { "priority": "HIGH", "reason": "Greenpeace, CAN-EU, WRI coordinated fact-check campaigns expected within 10-30 days. Coal-sourcing legacy is the attack vector." },
+          "partner": { "priority": "MEDIUM", "reason": "Supplier base sees Scope 3 cascade pressure. Compliant suppliers gain advantage; mid-tier face cost burden." },
+          "talent": { "priority": "MEDIUM", "reason": "Sustainability talent recruiting window opens — strong employer-brand signal. Especially valuable for US + EU sustainability hires." }
+        }
+      },
+      "defaultRecommendedAudiences": ["consumer", "employee", "press", "regulator", "investor", "ngo"],
+      "defaultCells": [
+        { "region": "germany", "stakeholder": "consumer" },
+        { "region": "germany", "stakeholder": "employee" },
+        { "region": "germany", "stakeholder": "press" },
+        { "region": "germany", "stakeholder": "investor" },
+        { "region": "germany", "stakeholder": "ngo" },
+        { "region": "germany", "stakeholder": "regulator" },
+        { "region": "eu", "stakeholder": "consumer" },
+        { "region": "eu", "stakeholder": "press" },
+        { "region": "eu", "stakeholder": "regulator" },
+        { "region": "eu", "stakeholder": "investor" },
+        { "region": "eu", "stakeholder": "ngo" },
+        { "region": "us-corporate", "stakeholder": "press" },
+        { "region": "us-corporate", "stakeholder": "investor" },
+        { "region": "us-corporate", "stakeholder": "ngo" },
+        { "region": "emerging", "stakeholder": "press" }
+      ],
+      "subFocusGroups": [
+        {
+          "id": "german-mothers",
+          "name": "German mothers (school-age kids)",
+          "icon": "👩‍👧",
+          "region": "germany",
+          "audience": "consumer",
+          "demoFilter": { "ageMin": 30, "ageMax": 50, "family": true },
+          "reason": "Strongest household-purchase decision-makers. Highly skeptical of CO₂ claims. Set long-term brand trust for 10+ year horizons.",
+          "personaPool": [
+            { "id": "tgm-anna", "name": "Anna Berger", "nameRoman": "Anna Berger", "age": 41, "role": "Pharmacist, mother of 2", "city": "Cologne", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Eco-aware", "Skeptical"] },
+            { "id": "tgm-katja", "name": "Katja Wolf", "nameRoman": "Katja Wolf", "age": 36, "role": "Civil servant, mother of 1", "city": "Hamburg", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Frugal"] },
+            { "id": "tgm-sandra", "name": "Sandra Hofmann", "nameRoman": "Sandra Hofmann", "age": 44, "role": "Office manager, mother of 3", "city": "Stuttgart", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Brand-conscious", "Frugal"] },
+            { "id": "tgm-julia", "name": "Julia Neumann", "nameRoman": "Julia Neumann", "age": 38, "role": "Freelance graphic designer, mother of 2", "city": "Berlin", "stakeholderRole": "consumer", "country": "germany", "values": ["Eco-aware", "Trend-forward", "Family-first"] },
+            { "id": "tgm-petra", "name": "Petra Klein", "nameRoman": "Petra Klein", "age": 47, "role": "Nurse, mother of 2 teens", "city": "Leipzig", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Skeptical", "Frugal"] },
+            { "id": "tgm-claudia", "name": "Claudia Becker", "nameRoman": "Claudia Becker", "age": 33, "role": "Stay-at-home mom, ex-marketing", "city": "Düsseldorf", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Brand-conscious"] },
+            { "id": "tgm-monika", "name": "Monika Schäfer", "nameRoman": "Monika Schäfer", "age": 49, "role": "Schoolteacher, mother of 2", "city": "Frankfurt", "stakeholderRole": "consumer", "country": "germany", "values": ["Family-first", "Eco-aware"] },
+            { "id": "tgm-tina", "name": "Tina Meyer", "nameRoman": "Tina Meyer", "age": 42, "role": "Part-time accountant, mother of 1", "city": "Munich", "stakeholderRole": "consumer", "country": "germany", "values": ["Frugal", "Family-first", "Skeptical"] }
+          ]
+        },
+        {
+          "id": "eu-policy-hawks",
+          "name": "EU policy hawks",
+          "icon": "⚖️",
+          "region": "eu",
+          "audience": "regulator",
+          "reason": "Will set the regulatory framing in upcoming CSRD guidance. Pre-briefing them protects against compliance surprises.",
+          "personaPool": [
+            { "id": "tgep-sophie", "name": "Sophie Marchand", "nameRoman": "Sophie Marchand", "age": 44, "role": "DG-CLIMA Senior Advisor", "city": "Brussels", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgep-piotr", "name": "Piotr Lewandowski", "nameRoman": "Piotr Lewandowski", "age": 51, "role": "European Parliament ENVI Committee Aide", "city": "Brussels", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgep-isabel", "name": "Isabel Costa Ferreira", "nameRoman": "Isabel Costa Ferreira", "age": 39, "role": "Portuguese Government Sustainability Advisor", "city": "Lisbon", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgep-mathieu", "name": "Mathieu Dupont", "nameRoman": "Mathieu Dupont", "age": 47, "role": "French Ministry of Ecological Transition Director", "city": "Paris", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Brand-conscious"] },
+            { "id": "tgep-elena", "name": "Elena Petrenko", "nameRoman": "Elena Petrenko", "age": 36, "role": "ECB Sustainable Finance Researcher", "city": "Frankfurt", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Tech-savvy"] },
+            { "id": "tgep-andreas", "name": "Andreas Holm", "nameRoman": "Andreas Holm", "age": 53, "role": "Danish Climate Commissioner Office", "city": "Copenhagen", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgep-marta", "name": "Marta Conti", "nameRoman": "Marta Conti", "age": 41, "role": "Italian CONSOB ESG Disclosure Officer", "city": "Rome", "stakeholderRole": "regulator", "country": "eu", "values": ["Career-driven", "Skeptical"] }
+          ]
+        },
+        {
+          "id": "esg-investors-q4",
+          "name": "ESG investors awaiting Q4",
+          "icon": "📈",
+          "region": "us-corporate",
+          "audience": "investor",
+          "reason": "Q4 earnings cycle: these analysts price disclosure quality directly into ESG fund weightings. Window is open for sustainability-linked debt.",
+          "personaPool": [
+            { "id": "tgi-darius", "name": "Darius Ford", "nameRoman": "Darius Ford", "age": 46, "role": "ESG Fund PM, BlackRock", "city": "New York", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Brand-conscious"] },
+            { "id": "tgi-amanda", "name": "Amanda Reyes", "nameRoman": "Amanda Reyes", "age": 38, "role": "ESG Senior Analyst, Vanguard", "city": "Philadelphia", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgi-justin", "name": "Justin Park", "nameRoman": "Justin Park", "age": 34, "role": "Sustainable Bonds Analyst, JP Morgan", "city": "New York", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Tech-savvy"] },
+            { "id": "tgi-monique", "name": "Monique Greer", "nameRoman": "Monique Greer", "age": 49, "role": "Director, ESG Strategy at Morgan Stanley", "city": "New York", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Brand-conscious"] },
+            { "id": "tgi-eric", "name": "Eric Chen", "nameRoman": "Eric Chen", "age": 41, "role": "Portfolio Manager, Calvert Research", "city": "Bethesda", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgi-natalie", "name": "Natalie Thompson", "nameRoman": "Natalie Thompson", "age": 32, "role": "Sustainable Investing Analyst, Fidelity", "city": "Boston", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Trend-forward"] },
+            { "id": "tgi-rajiv", "name": "Rajiv Mehta", "nameRoman": "Rajiv Mehta", "age": 44, "role": "ESG Research Lead, MSCI", "city": "New York", "stakeholderRole": "investor", "country": "us-corporate", "values": ["Career-driven", "Tech-savvy", "Skeptical"] }
+          ]
+        },
+        {
+          "id": "german-greenpeace",
+          "name": "German climate activists",
+          "icon": "🌱",
+          "region": "germany",
+          "audience": "ngo",
+          "reason": "High greenwashing-attack risk concentrated here. Specific worry from -42 sentiment German NGO cell. Pre-engagement mitigates campaign risk.",
+          "personaPool": [
+            { "id": "tgng-tobias", "name": "Tobias Reimann", "nameRoman": "Tobias Reimann", "age": 29, "role": "Greenpeace Germany Campaigner", "city": "Berlin", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Trend-forward", "Skeptical"] },
+            { "id": "tgng-lisa", "name": "Lisa Krämer", "nameRoman": "Lisa Krämer", "age": 32, "role": "Fridays for Future organizer", "city": "Hamburg", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Trend-forward"] },
+            { "id": "tgng-bernhard", "name": "Bernhard Fischer", "nameRoman": "Bernhard Fischer", "age": 51, "role": "BUND e.V. Climate Director", "city": "Berlin", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Career-driven", "Skeptical"] },
+            { "id": "tgng-marie", "name": "Marie Lehmann", "nameRoman": "Marie Lehmann", "age": 26, "role": "Climate Strike Berlin coordinator", "city": "Berlin", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Trend-forward", "Skeptical"] },
+            { "id": "tgng-stefan", "name": "Stefan Bauer", "nameRoman": "Stefan Bauer", "age": 38, "role": "ClientEarth Germany lawyer", "city": "Berlin", "stakeholderRole": "ngo", "country": "germany", "values": ["Career-driven", "Eco-aware", "Skeptical"] },
+            { "id": "tgng-helga", "name": "Helga Vogel", "nameRoman": "Helga Vogel", "age": 47, "role": "Forum Ökologische Marktwirtschaft researcher", "city": "Munich", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Career-driven"] },
+            { "id": "tgng-mateo", "name": "Mateo Roth", "nameRoman": "Mateo Roth", "age": 24, "role": "Last Generation activist", "city": "Frankfurt", "stakeholderRole": "ngo", "country": "germany", "values": ["Eco-aware", "Skeptical"] }
+          ]
+        },
+        {
+          "id": "gen-z-talent-eu",
+          "name": "Gen-Z sustainability talent (EU)",
+          "icon": "🎯",
+          "region": "eu",
+          "audience": "talent",
+          "demoFilter": { "ageMax": 25 },
+          "reason": "Strong likelihood-to-apply uplift signal. Recruiting window is open for sustainability hires across Brussels + Frankfurt offices.",
+          "personaPool": [
+            { "id": "tgt-emma", "name": "Emma Janssen", "nameRoman": "Emma Janssen", "age": 23, "role": "Master's in Climate Policy, KU Leuven", "city": "Brussels", "stakeholderRole": "talent", "country": "eu", "values": ["Eco-aware", "Career-driven", "Trend-forward"] },
+            { "id": "tgt-luka", "name": "Luka Novak", "nameRoman": "Luka Novak", "age": 25, "role": "Sustainability Consultant, Stockholm", "city": "Stockholm", "stakeholderRole": "talent", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgt-zoe", "name": "Zoé Lemieux", "nameRoman": "Zoé Lemieux", "age": 22, "role": "Sciences Po grad, EU Affairs", "city": "Paris", "stakeholderRole": "talent", "country": "eu", "values": ["Eco-aware", "Trend-forward"] },
+            { "id": "tgt-felix", "name": "Felix Andersen", "nameRoman": "Felix Andersen", "age": 24, "role": "ESG Trainee, Copenhagen", "city": "Copenhagen", "stakeholderRole": "talent", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgt-sara", "name": "Sara Eriksen", "nameRoman": "Sara Eriksen", "age": 25, "role": "Climate-tech Junior PM, Amsterdam", "city": "Amsterdam", "stakeholderRole": "talent", "country": "eu", "values": ["Eco-aware", "Tech-savvy", "Trend-forward"] },
+            { "id": "tgt-amir", "name": "Amir El-Sayed", "nameRoman": "Amir El-Sayed", "age": 23, "role": "Sustainable Finance MSc, Bocconi", "city": "Milan", "stakeholderRole": "talent", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgt-clara", "name": "Clara Ribeiro", "nameRoman": "Clara Ribeiro", "age": 24, "role": "Renewables Junior Analyst, Madrid", "city": "Madrid", "stakeholderRole": "talent", "country": "eu", "values": ["Career-driven", "Eco-aware"] },
+            { "id": "tgt-noah", "name": "Noah Kowalski", "nameRoman": "Noah Kowalski", "age": 22, "role": "ESG Bootcamp grad, Berlin", "city": "Berlin", "stakeholderRole": "talent", "country": "eu", "values": ["Eco-aware", "Trend-forward"] }
+          ]
+        },
+        {
+          "id": "german-employees-floor",
+          "name": "German floor-level employees",
+          "icon": "🛠️",
+          "region": "germany",
+          "audience": "employee",
+          "demoFilter": { "ageMin": 35 },
+          "reason": "Employee morale gap is unaddressed. They want a 'what changes for me Monday' companion document — not boardroom language.",
+          "personaPool": [
+            { "id": "tge-klaus", "name": "Klaus Müller", "nameRoman": "Klaus Müller", "age": 47, "role": "Plant Operations Manager", "city": "Heilbronn", "stakeholderRole": "employee", "country": "germany", "values": ["Frugal", "Family-first", "Skeptical"] },
+            { "id": "tge-frank", "name": "Frank Lindemann", "nameRoman": "Frank Lindemann", "age": 52, "role": "Lidl store manager (15 years)", "city": "Dortmund", "stakeholderRole": "employee", "country": "germany", "values": ["Career-driven", "Frugal"] },
+            { "id": "tge-petra", "name": "Petra Schwarz", "nameRoman": "Petra Schwarz", "age": 45, "role": "Logistics dispatch supervisor", "city": "Hannover", "stakeholderRole": "employee", "country": "germany", "values": ["Career-driven", "Family-first"] },
+            { "id": "tge-michael", "name": "Michael Weber", "nameRoman": "Michael Weber", "age": 49, "role": "Refrigeration technician", "city": "Leipzig", "stakeholderRole": "employee", "country": "germany", "values": ["Frugal", "Skeptical", "Tech-savvy"] },
+            { "id": "tge-doris", "name": "Doris Hartmann", "nameRoman": "Doris Hartmann", "age": 56, "role": "Kaufland HR coordinator", "city": "Neckarsulm", "stakeholderRole": "employee", "country": "germany", "values": ["Family-first", "Career-driven"] },
+            { "id": "tge-andreas", "name": "Andreas Krieger", "nameRoman": "Andreas Krieger", "age": 41, "role": "Warehouse shift lead", "city": "Bremen", "stakeholderRole": "employee", "country": "germany", "values": ["Frugal", "Skeptical"] },
+            { "id": "tge-renate", "name": "Renate Schulz", "nameRoman": "Renate Schulz", "age": 38, "role": "Cashier / department coordinator", "city": "Stuttgart", "stakeholderRole": "employee", "country": "germany", "values": ["Family-first", "Frugal"] },
+            { "id": "tge-thomas", "name": "Thomas Kaiser", "nameRoman": "Thomas Kaiser", "age": 44, "role": "Site safety officer", "city": "Cologne", "stakeholderRole": "employee", "country": "germany", "values": ["Career-driven", "Skeptical"] }
+          ]
+        }
+      ]
+    }
+  ]
+}

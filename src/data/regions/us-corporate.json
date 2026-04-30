@@ -1,0 +1,149 @@
+{
+  "code": "us-corporate",
+  "name": "United States",
+  "nameLocal": "United States",
+  "flag": "🇺🇸",
+  "language": "en-US",
+  "platforms": ["LinkedIn", "Twitter/X", "WSJ", "Reddit", "Bloomberg"],
+  "demographics": { "genZ": 18, "millennial": 32, "genX": 28, "boomer": 22 },
+  "personas": [
+    { "id": "alex", "name": "Alex Hayes", "nameRoman": "Alex Hayes", "age": 28, "role": "ESG Consultant at Bain", "city": "Boston", "stakeholderRole": "talent", "platforms": ["LinkedIn", "Twitter/X"], "values": ["Eco-aware", "Career-driven", "Trend-forward"] },
+    { "id": "morgan", "name": "Morgan Reeves", "nameRoman": "Morgan Reeves", "age": 32, "role": "Renewables PM at Tesla", "city": "Austin", "stakeholderRole": "talent", "platforms": ["LinkedIn", "Twitter/X"], "values": ["Career-driven", "Eco-aware", "Tech-savvy"] },
+    { "id": "rachel", "name": "Rachel Brennan", "nameRoman": "Rachel Brennan", "age": 39, "role": "Costco shopper / part-time accountant", "city": "Denver", "stakeholderRole": "consumer", "platforms": ["Twitter/X", "Reddit"], "values": ["Frugal", "Family-first", "Skeptical"] },
+    { "id": "kyle", "name": "Kyle Bennett", "nameRoman": "Kyle Bennett", "age": 44, "role": "ESG Investment Analyst", "city": "New York", "stakeholderRole": "consumer", "platforms": ["LinkedIn", "Bloomberg", "WSJ"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "janet", "name": "Janet Wong", "nameRoman": "Janet Wong", "age": 39, "role": "ESG Correspondent, Wall Street Journal", "city": "New York", "stakeholderRole": "press", "platforms": ["LinkedIn", "Twitter/X", "WSJ"], "values": ["Career-driven", "Eco-aware"] },
+    { "id": "darius", "name": "Darius Ford", "nameRoman": "Darius Ford", "age": 46, "role": "ESG Fund PM, BlackRock", "city": "New York", "stakeholderRole": "investor", "platforms": ["LinkedIn", "Bloomberg", "Reuters"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "derek", "name": "Derek Mason", "nameRoman": "Derek Mason", "age": 35, "role": "Senior Analyst, World Resources Institute", "city": "Washington DC", "stakeholderRole": "ngo", "platforms": ["LinkedIn", "Twitter/X", "WRI blog"], "values": ["Eco-aware", "Career-driven"] }
+  ],
+  "scenarios": {
+    "schwarz-co2": {
+      "messages": [
+        { "personaId": "alex", "stakeholderRole": "talent", "platform": "LinkedIn", "time": "07:42", "text": "Schwarz Group just dropped a Scope 3 emissions report at SBTi rigor — for a privately-held European retailer. This is the kind of company sustainability talent should be tracking. Recruiting just got interesting.", "sentiment": "positive" },
+        { "personaId": "morgan", "stakeholderRole": "talent", "platform": "Twitter/X", "time": "07:51", "text": "if you're a sustainability PM who's been ignoring european retail jobs, schwarz's report is your wakeup call. they're publishing what most US public companies won't.", "sentiment": "positive" },
+        { "personaId": "rachel", "stakeholderRole": "consumer", "platform": "Reddit", "time": "08:14", "text": "I'm an American Costco shopper who has never heard of Schwarz Group until this thread. Apparently they own Lidl. Cool I guess? Doesn't change my grocery list.", "sentiment": "neutral" },
+        { "personaId": "kyle", "stakeholderRole": "consumer", "platform": "Bloomberg", "time": "08:30", "text": "Voluntary Scope 3 disclosure from a private European retailer at SBTi standards. As an ESG analyst, this is exactly the kind of comparable we lack for the sector. Bullish on what it means for benchmarking.", "sentiment": "positive" },
+        { "personaId": "alex", "stakeholderRole": "talent", "platform": "Twitter/X", "time": "08:42", "text": "Three friends in sustainability already DM'd me about open Schwarz roles. The transparency of the report is a hiring magnet. This week's biggest employer-brand winner in the space.", "sentiment": "positive" },
+        { "personaId": "morgan", "stakeholderRole": "talent", "platform": "LinkedIn", "time": "08:55", "text": "Considering whether to apply. Trade-off: leave US tech compensation for European retailer with real climate work. The report changes my calculus more than I expected.", "sentiment": "positive" },
+        { "personaId": "rachel", "stakeholderRole": "consumer", "platform": "Twitter/X", "time": "09:10", "text": "Asked my husband if he heard of Schwarz CO₂ report. He said no. We shop at Costco. Tells you how much this lands with normal Americans.", "sentiment": "neutral" },
+        { "personaId": "kyle", "stakeholderRole": "consumer", "platform": "WSJ comments", "time": "09:24", "text": "If they maintain this disclosure cadence and add forward-looking targets with milestones, Schwarz becomes the European equivalent of Walmart's Project Gigaton — a sector-shaping commitment.", "sentiment": "positive" },
+        { "personaId": "janet", "stakeholderRole": "press", "platform": "WSJ", "time": "08:14", "text": "Schwarz Group's CO₂ report is the deepest disclosure from a major private retailer. WSJ piece in development for Q4 ESG roundup.", "sentiment": "positive" },
+        { "personaId": "janet", "stakeholderRole": "press", "platform": "Twitter/X", "time": "09:48", "text": "The audit roadmap question is what we'll keep asking. Without it, the report is a useful baseline but not yet a credibility moment.", "sentiment": "neutral" },
+        { "personaId": "darius", "stakeholderRole": "investor", "platform": "Bloomberg", "time": "08:55", "text": "BlackRock ESG read: Schwarz at SBTi-equivalent disclosure depth. We've been waiting for European private-retailer transparency at this level. Updating sector models.", "sentiment": "positive" },
+        { "personaId": "darius", "stakeholderRole": "investor", "platform": "LinkedIn", "time": "09:33", "text": "If Schwarz pairs this with sustainability-linked debt issuance, demand from US ESG funds will be strong. Q4 is the window.", "sentiment": "positive" },
+        { "personaId": "derek", "stakeholderRole": "ngo", "platform": "WRI blog", "time": "10:12", "text": "WRI analysis: Schwarz's disclosure is a positive private-sector data point but doesn't yet meet 1.5°C-aligned target benchmarks. Watching audit timeline closely.", "sentiment": "neutral" }
+      ],
+      "cells": {
+        "talent": {
+          "sentiment": 31,
+          "decisionImpact": { "label": "Likelihood to apply", "delta": 18, "unit": "%" },
+          "themes": [
+            "Strongest employer-brand signal in European retail this year",
+            "Real climate work + transparent reporting beats US-tech-comp for sustainability-minded talent",
+            "Recruiting window is open — talent is actively reaching out"
+          ],
+          "topQuotes": [
+            "Three friends in sustainability already DM'd me about open Schwarz roles.",
+            "Trade-off: leave US tech compensation for European retailer with real climate work. The report changes my calculus more than I expected."
+          ],
+          "risks": [
+            "Talent applies expecting climate work, gets pulled into general retail roles (medium — flag to recruiting)",
+            "Window closes if next year's report doesn't show progress (low if maintained)"
+          ],
+          "opportunities": [
+            "Loop talent acquisition — fast-track sustainability roles this quarter",
+            "Speaker tour at US sustainability MBA programs (Stanford, Yale SOM, Kellogg)",
+            "Build a 'sustainability career' page citing the report directly"
+          ]
+        },
+        "consumer": {
+          "sentiment": 6,
+          "decisionImpact": { "label": "Likelihood to buy / shop Lidl US", "delta": 2, "unit": "%" },
+          "themes": [
+            "Most American consumers haven't heard of Schwarz Group",
+            "ESG-aware investor consumers see strong signal",
+            "Mainstream awareness of Lidl US is low; report does not change purchase behavior"
+          ],
+          "topQuotes": [
+            "If they maintain this disclosure cadence and add forward-looking targets with milestones, Schwarz becomes the European equivalent of Walmart's Project Gigaton.",
+            "I'm an American Costco shopper who has never heard of Schwarz Group until this thread."
+          ],
+          "risks": [
+            "Effort/return ratio looks weak for US consumer perception (low strategic priority)",
+            "Investor narrative gets ahead of consumer narrative (manageable)"
+          ],
+          "opportunities": [
+            "Brief ESG analyst community — high-leverage audience",
+            "Don't over-invest in US consumer push for this report — wrong audience",
+            "Use US ESG analyst quotes to lend credibility to EU consumer comms"
+          ]
+        },
+        "press": {
+          "sentiment": 18,
+          "decisionImpact": { "label": "Likelihood of positive coverage", "delta": 12, "unit": "%" },
+          "themes": [
+            "WSJ ESG correspondent sees this as a deep private-retailer disclosure benchmark",
+            "Audit roadmap is the open follow-up question",
+            "Q4 ESG roundup feature material"
+          ],
+          "topQuotes": [
+            "Schwarz Group's CO₂ report is the deepest disclosure from a major private retailer.",
+            "Without [the audit roadmap], the report is a useful baseline but not yet a credibility moment."
+          ],
+          "risks": [
+            "If audit isn't announced within Q4, the audit-gap becomes the story (medium)",
+            "Story competes with US consumer-relevant ESG news (low)"
+          ],
+          "opportunities": [
+            "Embargoed pre-brief for WSJ + Bloomberg ESG correspondents",
+            "CEO interview scheduled for Q4 ESG roundup",
+            "Position as European equivalent of Walmart's Project Gigaton in messaging"
+          ]
+        },
+        "investor": {
+          "sentiment": 35,
+          "decisionImpact": { "label": "ESG fund inclusion / weighting", "delta": 16, "unit": "%" },
+          "themes": [
+            "BlackRock and major US ESG funds upgrade Schwarz exposure on disclosure depth",
+            "Window is open for sustainability-linked debt issuance Q4",
+            "Demand from US ESG funds will be strong if instrument is structured well"
+          ],
+          "topQuotes": [
+            "BlackRock ESG read: Schwarz at SBTi-equivalent disclosure depth.",
+            "If Schwarz pairs this with sustainability-linked debt issuance, demand from US ESG funds will be strong."
+          ],
+          "risks": [
+            "Without audit by Q1 2026, ESG inclusion stalls (medium)",
+            "Bond pricing absorbs credibility discount if audit drags (low-medium)"
+          ],
+          "opportunities": [
+            "Sustainability-linked debt issuance Q4 timed to ESG-fund inflows",
+            "BlackRock + Vanguard ESG-fund roundtable presenting reduction roadmap",
+            "ESG investor day with European + US fund participants"
+          ]
+        },
+        "ngo": {
+          "sentiment": -10,
+          "decisionImpact": { "label": "Likelihood of WRI / public critique", "delta": 15, "unit": "%" },
+          "themes": [
+            "WRI sees disclosure as positive but not yet 1.5°C-aligned",
+            "Watching audit timeline closely",
+            "Less aggressive than European NGO posture but still skeptical"
+          ],
+          "topQuotes": [
+            "WRI analysis: Schwarz's disclosure is a positive private-sector data point but doesn't yet meet 1.5°C-aligned target benchmarks.",
+            "Watching audit timeline closely."
+          ],
+          "risks": [
+            "WRI critical analysis published if audit doesn't materialize (medium)",
+            "US climate-NGO coalition aligns with EU CAN-EU position (medium)"
+          ],
+          "opportunities": [
+            "WRI roundtable on private-retailer disclosure best practice",
+            "Public commitment to 1.5°C-aligned targets in 2026 cycle",
+            "Co-author publication with WRI on sector benchmarks"
+          ]
+        }
+      }
+    }
+  }
+}

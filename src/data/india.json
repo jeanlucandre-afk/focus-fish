@@ -1,0 +1,88 @@
+{
+  "code": "india",
+  "name": "India",
+  "nameLocal": "भारत",
+  "flag": "🇮🇳",
+  "language": "en-IN/hi-IN",
+  "platforms": ["WhatsApp", "Instagram", "YouTube Shorts", "ShareChat", "Twitter/X"],
+  "demographics": { "genZ": 32, "millennial": 36, "genX": 22, "boomer": 10 },
+  "personas": [
+    { "id": "priya", "name": "Priya Sharma", "nameRoman": "Priya Sharma", "age": 26, "role": "Small Business Owner", "city": "Bangalore", "platforms": ["Instagram", "WhatsApp", "YouTube Shorts"], "values": ["Family-first", "Career-driven"] },
+    { "id": "arjun", "name": "Arjun Patel", "nameRoman": "Arjun Patel", "age": 32, "role": "IT Consultant", "city": "Mumbai", "platforms": ["Twitter/X", "WhatsApp", "YouTube Shorts"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "kavya", "name": "Kavya Reddy", "nameRoman": "Kavya Reddy", "age": 21, "role": "Engineering Student", "city": "Hyderabad", "platforms": ["Instagram", "ShareChat", "YouTube Shorts"], "values": ["Trend-forward", "Frugal"] },
+    { "id": "rohan", "name": "Rohan Singh", "nameRoman": "Rohan Singh", "age": 39, "role": "Government Officer", "city": "Delhi", "platforms": ["WhatsApp", "YouTube Shorts"], "values": ["Family-first", "Frugal", "National-pride"] },
+    { "id": "ananya", "name": "Ananya Iyer", "nameRoman": "Ananya Iyer", "age": 28, "role": "Marketing Executive", "city": "Chennai", "platforms": ["Instagram", "Twitter/X", "WhatsApp"], "values": ["Career-driven", "Trend-forward"] },
+    { "id": "vikram", "name": "Vikram Joshi", "nameRoman": "Vikram Joshi", "age": 49, "role": "Shopkeeper", "city": "Jaipur", "platforms": ["WhatsApp", "ShareChat"], "values": ["Frugal", "Family-first"] }
+  ],
+  "scenarios": {
+    "coke-launch": {
+      "sentiment": { "positive": 68, "neutral": 22, "negative": 10 },
+      "messages": [
+        { "personaId": "kavya", "platform": "Instagram", "time": "13:42", "text": "lychee coke?! finally something that's not too sweet for indian palate. BRB buying", "sentiment": "positive" },
+        { "personaId": "priya", "platform": "WhatsApp", "time": "13:43", "text": "Tried it at the store today. ₹40 for 250ml is a bit much but the flavor is genuinely refreshing in summer", "sentiment": "positive" },
+        { "personaId": "arjun", "platform": "Twitter/X", "time": "13:45", "text": "Coca-Cola India playing the LTO game well. Lychee is a familiar fruit here, low cultural risk, good summer launch timing.", "sentiment": "positive" },
+        { "personaId": "vikram", "platform": "WhatsApp", "time": "13:47", "text": "Customers asking for it at my shop. Distributor said next stock arrives Monday. ", "sentiment": "positive" },
+        { "personaId": "rohan", "platform": "WhatsApp", "time": "13:48", "text": "Beta keeps asking. ₹40 ek baar le ke dekha jaaye. Sugar level is the only worry.", "translation": "Son keeps asking. Will buy once for ₹40 to try. Sugar level is the only worry.", "sentiment": "neutral" },
+        { "personaId": "ananya", "platform": "Instagram", "time": "13:50", "text": "Saw the campaign on Hotstar last night. Background music is desi-fusion. Smart targeting for tier-1 tier-2", "sentiment": "positive" },
+        { "personaId": "kavya", "platform": "ShareChat", "time": "13:52", "text": "Bestie aur main dono ne try kiya, full paisa vasool 🥤", "translation": "Bestie and I both tried it, full value for money 🥤", "sentiment": "positive" },
+        { "personaId": "arjun", "platform": "YouTube Shorts", "time": "13:54", "text": "If they price-drop to ₹25 for 250ml in tier-3 cities, this becomes a Thums Up rival overnight", "sentiment": "positive" },
+        { "personaId": "priya", "platform": "Instagram", "time": "13:56", "text": "Packaging looks more premium than the regular Coke. Good for parties. Buying for Sunday brunch.", "sentiment": "positive" },
+        { "personaId": "vikram", "platform": "ShareChat", "time": "13:58", "text": "ladies hi zyada le rahi hain ye. men still prefer Thums Up", "translation": "Mostly women buying it. Men still prefer Thums Up.", "sentiment": "neutral" },
+        { "personaId": "ananya", "platform": "Twitter/X", "time": "14:00", "text": "Coke understands India better than most international brands. Pricing tiers, festive timing, local flavors. Textbook.", "sentiment": "positive" },
+        { "personaId": "rohan", "platform": "YouTube Shorts", "time": "14:02", "text": "Bachon ko ek hi baar denge. Frooti hi best hai for kids. ", "translation": "Will give it to kids only once. Frooti is still best for children.", "sentiment": "neutral" }
+      ],
+      "topQuotes": ["lychee coke?! finally something that's not too sweet for indian palate. BRB buying", "If they price-drop to ₹25 for 250ml in tier-3 cities, this becomes a Thums Up rival overnight"],
+      "insights": [
+        "68% positive — strongest pricing-sensitive enthusiasm of the three markets",
+        "WhatsApp + ShareChat code-switching (Hindi-English) is where the buzz actually spreads",
+        "Tier-2/tier-3 price-tier strategy is the unlock — currently positioned only for tier-1"
+      ]
+    },
+    "tesla-price": {
+      "sentiment": { "positive": 51, "neutral": 32, "negative": 17 },
+      "messages": [
+        { "personaId": "arjun", "platform": "Twitter/X", "time": "13:42", "text": "Tesla India price cut. Still ₹60L+. Out of reach for 99% of the country. Aspirational marketing only.", "sentiment": "neutral" },
+        { "personaId": "ananya", "platform": "Instagram", "time": "13:44", "text": "If they actually invest in showrooms in tier-2 cities, this changes things. Right now it's a Mumbai-Bangalore-Delhi toy.", "sentiment": "neutral" },
+        { "personaId": "rohan", "platform": "WhatsApp", "time": "13:46", "text": "Charging stations toh hain hi nahi proper. Pehle infra to banao.", "translation": "Charging stations don't even exist properly. First build the infrastructure.", "sentiment": "negative" },
+        { "personaId": "priya", "platform": "WhatsApp", "time": "13:48", "text": "My cousin in Bangalore booked one. Says delivery is 6 months out even with the cut. Demand exists.", "sentiment": "positive" },
+        { "personaId": "kavya", "platform": "Instagram", "time": "13:50", "text": "wait can you even get one in hyderabad?? they said showroom coming soon for like a year now", "sentiment": "negative" },
+        { "personaId": "vikram", "platform": "WhatsApp", "time": "13:52", "text": "Mahindra aur Tata banaa rahe hain electric. Apne desh ke logo ko prefer karna chahiye.", "translation": "Mahindra and Tata are making electric vehicles. We should prefer our own country's brands.", "sentiment": "negative" },
+        { "personaId": "arjun", "platform": "YouTube Shorts", "time": "13:54", "text": "Tesla cutting price = signal that EV adoption is accelerating in emerging markets. Good macro indicator.", "sentiment": "positive" },
+        { "personaId": "ananya", "platform": "Twitter/X", "time": "13:56", "text": "Brand value still strong in metros. The status signal is real. Even at the new price, it's a flex car.", "sentiment": "positive" },
+        { "personaId": "priya", "platform": "Instagram", "time": "13:58", "text": "Honestly Hyundai Ioniq 5 + the price cut on it last month is more interesting to me", "sentiment": "neutral" },
+        { "personaId": "kavya", "platform": "ShareChat", "time": "14:00", "text": "Tesla in Hyderabad showroom dikha next year tak hopefully", "translation": "Hopefully Tesla showroom in Hyderabad will appear by next year.", "sentiment": "neutral" },
+        { "personaId": "rohan", "platform": "YouTube Shorts", "time": "14:02", "text": "Bachon ke liye safe nahi hai itna bada autonomy feature. Highway pe khatra.", "translation": "Not safe for kids with such autonomous features. Risky on highways.", "sentiment": "negative" },
+        { "personaId": "vikram", "platform": "ShareChat", "time": "14:04", "text": "Petrol gaadi achhi hai. Service network har shahar mein.", "translation": "Petrol cars are good. Service network is in every city.", "sentiment": "negative" }
+      ],
+      "topQuotes": ["Charging stations toh hain hi nahi proper. Pehle infra to banao.", "Tesla cutting price = signal that EV adoption is accelerating in emerging markets. Good macro indicator."],
+      "insights": [
+        "51% positive but infrastructure concerns dominate negatives",
+        "Domestic EV (Mahindra, Tata, Hyundai) framing is mainstream",
+        "Tier-1 metro aspirational signal vs tier-2/tier-3 'why not Indian brands' is the core split"
+      ]
+    },
+    "olympic-ad": {
+      "sentiment": { "positive": 81, "neutral": 14, "negative": 5 },
+      "messages": [
+        { "personaId": "rohan", "platform": "WhatsApp", "time": "13:42", "text": "Bahut accha ad hai. India ke athletes ka samman aisa hi hona chahiye.", "translation": "Very good ad. India's athletes should be honored like this.", "sentiment": "positive" },
+        { "personaId": "kavya", "platform": "Instagram", "time": "13:44", "text": "okay i actually got chills. the shot of the wrestler from haryana training in the field?? legendary", "sentiment": "positive" },
+        { "personaId": "ananya", "platform": "Twitter/X", "time": "13:45", "text": "Nike India finally telling stories with depth. Less Mumbai-shot-in-LA-style and more authentic.", "sentiment": "positive" },
+        { "personaId": "priya", "platform": "Instagram", "time": "13:47", "text": "Sharing in our family group. My niece is starting badminton, this is exactly the inspiration she needs", "sentiment": "positive" },
+        { "personaId": "arjun", "platform": "Twitter/X", "time": "13:49", "text": "Smart strategy. India's Olympic story is finally a brand-marketable narrative. Neeraj Chopra effect compounding.", "sentiment": "positive" },
+        { "personaId": "vikram", "platform": "WhatsApp", "time": "13:51", "text": "Mera beta neeche khelne gaya hai dekh ke. Yahi asar chahiye!", "translation": "My son went down to play after watching. This is the impact we need!", "sentiment": "positive" },
+        { "personaId": "kavya", "platform": "ShareChat", "time": "13:53", "text": "guys saw this in my college canteen tv. whole hostel got hyped 🇮🇳", "sentiment": "positive" },
+        { "personaId": "rohan", "platform": "YouTube Shorts", "time": "13:55", "text": "Athletes ko proper grants milne chahiye. Ad to ban gaya, ab funding bhi badhaye government.", "translation": "Athletes should get proper grants. Ad is made, now government should also increase funding.", "sentiment": "neutral" },
+        { "personaId": "ananya", "platform": "Instagram", "time": "13:57", "text": "Voiceover by a Hindi-speaking athlete instead of celebrity = chef's kiss. Authenticity over gloss.", "sentiment": "positive" },
+        { "personaId": "priya", "platform": "WhatsApp", "time": "13:59", "text": "Ad mein women athletes ko equally feature kiya gaya hai. That matters.", "translation": "Ad features women athletes equally. That matters.", "sentiment": "positive" },
+        { "personaId": "arjun", "platform": "YouTube Shorts", "time": "14:01", "text": "If the apparel collection drops with the ad, this becomes the highest grossing campaign in Nike India history", "sentiment": "positive" },
+        { "personaId": "vikram", "platform": "ShareChat", "time": "14:03", "text": "Bharat ki team jeetegi is baar. Faith hai!", "translation": "India's team will win this time. I have faith!", "sentiment": "positive" }
+      ],
+      "topQuotes": ["okay i actually got chills. the shot of the wrestler from haryana training in the field?? legendary", "Athletes ko proper grants milne chahiye. Ad to ban gaya, ab funding bhi badhaye government."],
+      "insights": [
+        "81% positive — highest of the three markets, broadest demographic alignment",
+        "Authentic-Hindi voiceover and women-athlete featuring drove the lift",
+        "Cross-class appeal from tier-1 marketers to tier-3 shopkeepers"
+      ]
+    }
+  }
+}

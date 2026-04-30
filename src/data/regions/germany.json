@@ -1,0 +1,223 @@
+{
+  "code": "germany",
+  "name": "Germany",
+  "nameLocal": "Deutschland",
+  "flag": "🇩🇪",
+  "language": "de-DE/en-DE",
+  "platforms": ["LinkedIn", "Xing", "Twitter/X", "Spiegel Online", "Tagesschau"],
+  "demographics": { "genZ": 14, "millennial": 28, "genX": 32, "boomer": 26 },
+  "personas": [
+    { "id": "sabine", "name": "Sabine Wagner", "nameRoman": "Sabine Wagner", "age": 38, "role": "Primary School Teacher", "city": "Munich", "stakeholderRole": "consumer", "platforms": ["Twitter/X", "Spiegel Online"], "values": ["Family-first", "Eco-aware", "Skeptical"] },
+    { "id": "klaus", "name": "Klaus Müller", "nameRoman": "Klaus Müller", "age": 47, "role": "Plant Operations Manager", "city": "Heilbronn", "stakeholderRole": "employee", "platforms": ["LinkedIn", "Xing"], "values": ["Frugal", "Family-first", "Skeptical"] },
+    { "id": "lena", "name": "Lena Hoffmann", "nameRoman": "Lena Hoffmann", "age": 28, "role": "Sustainability Consultant", "city": "Berlin", "stakeholderRole": "talent", "platforms": ["LinkedIn", "Twitter/X"], "values": ["Eco-aware", "Career-driven", "Trend-forward"] },
+    { "id": "viktor", "name": "Viktor Lange", "nameRoman": "Viktor Lange", "age": 51, "role": "Procurement Director, Mid-tier supplier", "city": "Stuttgart", "stakeholderRole": "partner", "platforms": ["LinkedIn", "Xing"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "felix", "name": "Felix Krüger", "nameRoman": "Felix Krüger", "age": 22, "role": "Gig-economy Delivery Rider", "city": "Hamburg", "stakeholderRole": "consumer", "platforms": ["Twitter/X", "TikTok"], "values": ["Frugal", "Trend-forward"] },
+    { "id": "annika", "name": "Annika Becker", "nameRoman": "Annika Becker", "age": 31, "role": "Logistics Analyst, Kaufland HQ", "city": "Neckarsulm", "stakeholderRole": "employee", "platforms": ["LinkedIn", "Xing"], "values": ["Career-driven", "Eco-aware"] },
+    { "id": "hannah", "name": "Hannah Voss", "nameRoman": "Hannah Voss", "age": 36, "role": "Climate Reporter, Süddeutsche Zeitung", "city": "Munich", "stakeholderRole": "press", "platforms": ["Twitter/X", "Süddeutsche", "Spiegel Online"], "values": ["Eco-aware", "Skeptical", "Career-driven"] },
+    { "id": "juergen", "name": "Jürgen Hartmann", "nameRoman": "Jürgen Hartmann", "age": 52, "role": "ESG Analyst, DWS Asset Management", "city": "Frankfurt", "stakeholderRole": "investor", "platforms": ["LinkedIn", "Reuters", "Bloomberg"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "tobias", "name": "Tobias Reimann", "nameRoman": "Tobias Reimann", "age": 29, "role": "Greenpeace Germany Campaigner", "city": "Berlin", "stakeholderRole": "ngo", "platforms": ["Twitter/X", "Instagram", "Greenpeace blog"], "values": ["Eco-aware", "Trend-forward", "Skeptical"] },
+    { "id": "ingrid", "name": "Ingrid Bauer", "nameRoman": "Ingrid Bauer", "age": 44, "role": "Bundestag Energy Committee Advisor", "city": "Berlin", "stakeholderRole": "regulator", "platforms": ["LinkedIn", "Tagesschau"], "values": ["Career-driven", "Eco-aware"] }
+  ],
+  "scenarios": {
+    "schwarz-co2": {
+      "messages": [
+        { "personaId": "sabine", "stakeholderRole": "consumer", "platform": "Twitter/X", "time": "10:42", "text": "50 Seiten CO₂-Mathematik. Zeigt mir EIN geschlossenes Kohlekraftwerk. #Greenwashing", "translation": "50 pages of carbon math. Show me ONE closed coal plant. #Greenwashing", "sentiment": "negative" },
+        { "personaId": "klaus", "stakeholderRole": "employee", "platform": "LinkedIn", "time": "10:43", "text": "Stolz auf das Reporting — aber was ändert sich für uns auf der Werksetage? Bitte mehr 'Was macht WIR anders ab Montag', weniger Vorstandssprache.", "translation": "Proud of the reporting — but what changes for us on the floor? Please more 'what WE do differently from Monday', less boardroom language.", "sentiment": "neutral" },
+        { "personaId": "lena", "stakeholderRole": "talent", "platform": "LinkedIn", "time": "10:45", "text": "Schwarz Group veröffentlicht ein transparentes CO₂-Reporting mit klaren 2028-Zielen. Genau die Art Unternehmen, bei denen ich meine nächsten 5 Jahre aufbauen möchte.", "translation": "Schwarz Group publishes a transparent CO₂ report with clear 2028 targets. Exactly the kind of company I'd build my next 5 years at.", "sentiment": "positive" },
+        { "personaId": "viktor", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "10:48", "text": "Solides Reporting auf SBTi-Niveau. Wir als Lieferant müssen jetzt unsere Scope 3-Daten auf das gleiche Niveau bringen — das ist Aufwand, aber fair.", "translation": "Solid reporting at SBTi level. As a supplier we now have to bring our Scope 3 data to the same level — it's effort, but fair.", "sentiment": "neutral" },
+        { "personaId": "felix", "stakeholderRole": "consumer", "platform": "TikTok", "time": "10:51", "text": "Lidl postet ein 50-Seiten-PDF über Klima. Preis im Laden: gleich. Verpackung: gleich. Branding-Aktion?", "translation": "Lidl drops a 50-page climate PDF. Price in store: same. Packaging: same. Branding stunt?", "sentiment": "negative" },
+        { "personaId": "annika", "stakeholderRole": "employee", "platform": "LinkedIn", "time": "10:55", "text": "Als Logistik-Analystin bei Kaufland: das Reporting ist fundiert, aber die Brücke zwischen Konzern-Targets und Standort-Reduktionsplänen fehlt mir.", "translation": "As a Kaufland logistics analyst: the reporting is solid, but the bridge between corporate targets and site-level reduction plans is missing.", "sentiment": "neutral" },
+        { "personaId": "sabine", "stakeholderRole": "consumer", "platform": "Spiegel Online", "time": "11:02", "text": "Wo ist die Drittprüfung? Ohne externe Validierung sind das nur schöne Zahlen.", "translation": "Where's the third-party validation? Without external audit, these are just pretty numbers.", "sentiment": "negative" },
+        { "personaId": "lena", "stakeholderRole": "talent", "platform": "Twitter/X", "time": "11:08", "text": "Schwarz Group's transparency on Scope 3 is rare for a private company at this scale. Big employer-brand signal. Watching for follow-through.", "sentiment": "positive" },
+        { "personaId": "klaus", "stakeholderRole": "employee", "platform": "Xing", "time": "11:14", "text": "Im Werk reden wir nicht über Vorstand-Reports. Wir reden über die Heizung in Halle 3. Das ist die Brücke, die fehlt.", "translation": "On the floor we don't talk about board reports. We talk about the heating in Hall 3. That's the missing bridge.", "sentiment": "negative" },
+        { "personaId": "viktor", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "11:20", "text": "Ein klarer Schritt in die richtige Richtung. Wir würden eine Partnerschaft im Bereich emissionsarme Verpackung jetzt selbstbewusst pitchen.", "translation": "A clear step in the right direction. We'd confidently pitch a low-emission packaging partnership now.", "sentiment": "positive" },
+        { "personaId": "hannah", "stakeholderRole": "press", "platform": "Twitter/X", "time": "10:51", "text": "Schwarz Group veröffentlicht 50-seitigen CO₂-Bericht mit Scope 1-3. Erstes europäisches Privatunternehmen dieser Größe mit dieser Tiefe. Story für Wochenende.", "translation": "Schwarz Group publishes 50-page CO₂ report covering Scope 1-3. First European private company of this size at this depth. Weekend feature material.", "sentiment": "positive" },
+        { "personaId": "hannah", "stakeholderRole": "press", "platform": "Süddeutsche", "time": "11:35", "text": "Quelle aus der Branche: Drittprüfung steht aus. Das ist die Schlagzeile, die Schwarz noch zu klären hat.", "translation": "Industry source: third-party audit pending. That's the headline Schwarz still has to clear.", "sentiment": "neutral" },
+        { "personaId": "juergen", "stakeholderRole": "investor", "platform": "LinkedIn", "time": "11:08", "text": "DWS-Sicht: Schwarz Group's Scope 3 disclosure auf SBTi-Niveau ist ein klarer Pluspunkt im ESG-Rating. Score-Anhebung wahrscheinlich.", "translation": "DWS view: Schwarz Group's Scope 3 disclosure at SBTi level is a clear plus in the ESG rating. Score upgrade likely.", "sentiment": "positive" },
+        { "personaId": "juergen", "stakeholderRole": "investor", "platform": "Reuters", "time": "11:42", "text": "Voraussetzung: Drittprüfung folgt im 12-Monats-Fenster. Ohne Audit verliert das Reporting an Glaubwürdigkeit für institutionelle Investoren.", "translation": "Caveat: third-party audit follows within 12-month window. Without audit, the reporting loses credibility for institutional investors.", "sentiment": "neutral" },
+        { "personaId": "tobias", "stakeholderRole": "ngo", "platform": "Twitter/X", "time": "11:02", "text": "Schwarz veröffentlicht 50 Seiten CO₂-Mathematik. Wir warten seit 4 Jahren auf das Schließen des Kohlebezugs. Greenwashing-Alarm. 🚨", "translation": "Schwarz publishes 50 pages of carbon math. We've waited 4 years for them to end coal sourcing. Greenwashing alert. 🚨", "sentiment": "negative" },
+        { "personaId": "tobias", "stakeholderRole": "ngo", "platform": "Greenpeace blog", "time": "12:15", "text": "Wir werden den Bericht öffentlich gegenchecken. Disclosure ohne Reduktionsplan ist Marketing.", "translation": "We will publicly fact-check the report. Disclosure without a reduction plan is marketing.", "sentiment": "negative" },
+        { "personaId": "ingrid", "stakeholderRole": "regulator", "platform": "LinkedIn", "time": "11:50", "text": "Genau die Art freiwilliger Offenlegung, die wir uns für CSRD wünschen. Schwarz setzt einen privaten Sektor-Benchmark vor regulatorischer Pflicht.", "translation": "Exactly the kind of voluntary disclosure we want for CSRD. Schwarz sets a private-sector benchmark ahead of regulatory mandate.", "sentiment": "positive" }
+      ],
+      "cells": {
+        "consumer": {
+          "sentiment": -28,
+          "decisionImpact": { "label": "Likelihood to buy", "delta": -12, "unit": "%" },
+          "themes": [
+            "Not ambitious enough vs the 2030 climate targets",
+            "Feels like corporate PR language",
+            "Where's the third-party validation?"
+          ],
+          "topQuotes": [
+            "50 Seiten CO₂-Mathematik. Zeigt mir EIN geschlossenes Kohlekraftwerk.",
+            "Wo ist die Drittprüfung? Ohne externe Validierung sind das nur schöne Zahlen."
+          ],
+          "risks": [
+            "Greenwashing accusations from environmental press (high)",
+            "Trust erosion vs competitors who audit publicly (medium)"
+          ],
+          "opportunities": [
+            "Add concrete reduction milestones with year-by-year targets",
+            "Commission third-party validation (SBTi or CDP A-list)",
+            "Lead with 2024 progress already made, not 2028 forecast"
+          ]
+        },
+        "employee": {
+          "sentiment": 14,
+          "decisionImpact": { "label": "Internal morale impact", "delta": "+0.6", "unit": "/5" },
+          "themes": [
+            "Pride in being part of a transparent company",
+            "Boardroom language doesn't reach the shop floor",
+            "Want a 'what changes for me Monday' companion document"
+          ],
+          "topQuotes": [
+            "Stolz auf das Reporting — aber was ändert sich für uns auf der Werksetage?",
+            "Im Werk reden wir nicht über Vorstand-Reports. Wir reden über die Heizung in Halle 3."
+          ],
+          "risks": [
+            "Disengagement from operations staff if no plain-language version (medium)",
+            "Mid-management caught between corporate framing and floor reality (medium)"
+          ],
+          "opportunities": [
+            "Plain-language internal companion doc by site",
+            "Site-level reduction plans surfacing what changes for each team",
+            "Townhalls with operations VP linking targets to floor work"
+          ]
+        },
+        "talent": {
+          "sentiment": 22,
+          "decisionImpact": { "label": "Likelihood to apply", "delta": 18, "unit": "%" },
+          "themes": [
+            "Strong employer-brand signal in sustainability space",
+            "Rare transparency for a private company at this scale",
+            "Watching for follow-through — credibility hinges on action"
+          ],
+          "topQuotes": [
+            "Schwarz Group's transparency on Scope 3 is rare for a private company at this scale. Big employer-brand signal.",
+            "Genau die Art Unternehmen, bei denen ich meine nächsten 5 Jahre aufbauen möchte."
+          ],
+          "risks": [
+            "Talent will follow whether reporting becomes annual + audited (low if maintained)",
+            "Mid-2027 progress check is a credibility moment"
+          ],
+          "opportunities": [
+            "Loop recruiting team — sustainability hire window is open",
+            "Lena Hoffmann profile = ideal sustainability consultant target persona",
+            "Co-author piece with sustainability hires for next year's report"
+          ]
+        },
+        "partner": {
+          "sentiment": -8,
+          "decisionImpact": { "label": "Likelihood to continue partnership", "delta": -3, "unit": "%" },
+          "themes": [
+            "Solid SBTi-level reporting raises supplier requirements",
+            "Scope 3 expectations cascade to mid-tier suppliers",
+            "Some partners see opportunity, others see compliance burden"
+          ],
+          "topQuotes": [
+            "Solides Reporting auf SBTi-Niveau. Wir als Lieferant müssen jetzt unsere Scope 3-Daten auf das gleiche Niveau bringen — das ist Aufwand, aber fair.",
+            "Wir würden eine Partnerschaft im Bereich emissionsarme Verpackung jetzt selbstbewusst pitchen."
+          ],
+          "risks": [
+            "Mid-tier suppliers without ESG resources may churn (medium)",
+            "Compliance cost passed to Schwarz via supplier price increases (medium)"
+          ],
+          "opportunities": [
+            "Supplier development program with shared Scope 3 templates",
+            "Premium-positioning for already-compliant partners",
+            "Joint sustainability press across top 5 partners as halo"
+          ]
+        },
+        "press": {
+          "sentiment": 12,
+          "decisionImpact": { "label": "Likelihood of positive coverage", "delta": 9, "unit": "%" },
+          "themes": [
+            "First European private retailer at this disclosure depth — story-worthy",
+            "Headline angle is the missing third-party audit",
+            "Weekend feature material if Schwarz pre-briefs reporters"
+          ],
+          "topQuotes": [
+            "Erstes europäisches Privatunternehmen dieser Größe mit dieser Tiefe. Story für Wochenende.",
+            "Drittprüfung steht aus. Das ist die Schlagzeile, die Schwarz noch zu klären hat."
+          ],
+          "risks": [
+            "If audit isn't announced fast, the audit-gap becomes the story (high)",
+            "Greenpeace counter-narrative may dominate framing (medium)"
+          ],
+          "opportunities": [
+            "Embargoed pre-brief 4-5 climate reporters with audit-roadmap exclusive",
+            "Op-ed by CEO in Süddeutsche or FAZ pairing report with concrete reductions",
+            "Weekend long-read with internal reduction-plan walk-through"
+          ]
+        },
+        "investor": {
+          "sentiment": 24,
+          "decisionImpact": { "label": "ESG rating impact", "delta": "+0.4", "unit": " stars" },
+          "themes": [
+            "DWS and other German institutional investors see clear ESG-rating uplift",
+            "Score upgrade likely if audit follows within 12 months",
+            "Schwarz becomes a private-equity ESG benchmark"
+          ],
+          "topQuotes": [
+            "DWS-Sicht: Schwarz Group's Scope 3 disclosure auf SBTi-Niveau ist ein klarer Pluspunkt im ESG-Rating.",
+            "Voraussetzung: Drittprüfung folgt im 12-Monats-Fenster. Ohne Audit verliert das Reporting an Glaubwürdigkeit."
+          ],
+          "risks": [
+            "ESG score can be downgraded if audit delays past 12 months (medium)",
+            "Bond pricing could absorb credibility discount if audit drags (low-medium)"
+          ],
+          "opportunities": [
+            "ESG investor day Q4 — present audit roadmap + reduction milestones",
+            "DWS/Allianz GI partnership on green-debt issuance referencing this report",
+            "Position Schwarz as the private-retailer ESG benchmark in IR materials"
+          ]
+        },
+        "ngo": {
+          "sentiment": -42,
+          "decisionImpact": { "label": "Likelihood of public attack campaign", "delta": 35, "unit": "%" },
+          "themes": [
+            "Greenpeace and Climate Action Network see disclosure without reduction as performative",
+            "Coal-sourcing legacy is the loud open-question",
+            "NGO fact-check campaign likely within 2 weeks"
+          ],
+          "topQuotes": [
+            "Schwarz veröffentlicht 50 Seiten CO₂-Mathematik. Wir warten seit 4 Jahren auf das Schließen des Kohlebezugs.",
+            "Disclosure ohne Reduktionsplan ist Marketing."
+          ],
+          "risks": [
+            "Greenpeace public fact-check campaign within 2 weeks (high)",
+            "Twitter/X coalition campaign with #Greenwashing tag (high)",
+            "Joint NGO open letter within 30 days (medium)"
+          ],
+          "opportunities": [
+            "Pre-engage 2-3 NGO contacts with reduction-plan walkthrough before launch",
+            "Commit publicly to a coal-sourcing exit timeline alongside the report",
+            "Invite Greenpeace and CAN to a closed-door technical briefing"
+          ]
+        },
+        "regulator": {
+          "sentiment": 31,
+          "decisionImpact": { "label": "Regulatory goodwill", "delta": "+0.6", "unit": "/5" },
+          "themes": [
+            "Bundestag and EU Commission see Schwarz as voluntary CSRD pioneer",
+            "Sets a benchmark before mandatory disclosure kicks in",
+            "Strong relationship-building moment with policy advisors"
+          ],
+          "topQuotes": [
+            "Genau die Art freiwilliger Offenlegung, die wir uns für CSRD wünschen.",
+            "Schwarz setzt einen privaten Sektor-Benchmark vor regulatorischer Pflicht."
+          ],
+          "risks": [
+            "Goodwill is contingent on annual disclosure cadence — silence = backsliding (low)",
+            "Other regulators may set Schwarz as the floor, not the ceiling (low)"
+          ],
+          "opportunities": [
+            "Brief Bundestag Energy Committee + Brussels DG-CLIMA on roadmap",
+            "Invite policy advisors to ESG investor day",
+            "Use voluntary-disclosure positioning in CSRD/CSDDD discussions"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "code": "china",
+  "name": "China",
+  "nameLocal": "中国",
+  "flag": "🇨🇳",
+  "language": "zh-CN",
+  "platforms": ["Weibo", "Douyin", "Xiaohongshu", "Bilibili", "WeChat"],
+  "demographics": { "genZ": 24, "millennial": 38, "genX": 26, "boomer": 12 },
+  "personas": [
+    { "id": "wei", "name": "王伟", "nameRoman": "Wei Wang", "age": 28, "role": "Marketing Manager", "city": "Shanghai", "platforms": ["Weibo", "Xiaohongshu", "WeChat"], "values": ["Brand-conscious", "Trend-forward", "Career-driven"] },
+    { "id": "linxue", "name": "林雪", "nameRoman": "Lin Xue", "age": 24, "role": "Content Creator", "city": "Chengdu", "platforms": ["Douyin", "Xiaohongshu", "Bilibili"], "values": ["Trend-forward", "Eco-aware"] },
+    { "id": "zhanghao", "name": "张昊", "nameRoman": "Zhang Hao", "age": 35, "role": "Software Engineer", "city": "Hangzhou", "platforms": ["WeChat", "Bilibili", "Weibo"], "values": ["Frugal", "Tech-savvy"] },
+    { "id": "chenmin", "name": "陈敏", "nameRoman": "Chen Min", "age": 42, "role": "Schoolteacher", "city": "Guangzhou", "platforms": ["WeChat", "Douyin"], "values": ["Family-first", "Brand-conscious"] },
+    { "id": "liyang", "name": "李洋", "nameRoman": "Li Yang", "age": 19, "role": "University Student", "city": "Beijing", "platforms": ["Bilibili", "Xiaohongshu", "Douyin"], "values": ["Trend-forward", "National-pride"] },
+    { "id": "wanglei", "name": "王磊", "nameRoman": "Wang Lei", "age": 51, "role": "Small Business Owner", "city": "Wuhan", "platforms": ["WeChat", "Weibo"], "values": ["Frugal", "Family-first"] }
+  ],
+  "scenarios": {
+    "coke-launch": {
+      "sentiment": { "positive": 71, "neutral": 19, "negative": 10 },
+      "messages": [
+        { "personaId": "linxue", "platform": "Xiaohongshu", "time": "13:42", "text": "刚试了荔枝可乐 真的有南方夏天的味道！甜度刚好不腻 推荐！", "translation": "Just tried Lychee Coke, it really has the taste of a southern summer! The sweetness is just right, not cloying. Recommend!", "sentiment": "positive" },
+        { "personaId": "wei", "platform": "Weibo", "time": "13:43", "text": "包装很有质感 联名款大概率会火 已下单一箱办公室分享", "translation": "The packaging has a great feel. The collaboration edition will probably go viral. Already ordered a case to share at the office.", "sentiment": "positive" },
+        { "personaId": "liyang", "platform": "Bilibili", "time": "13:44", "text": "这种荔枝味的快消品 国货品牌也能做 何必非要可口可乐", "translation": "These lychee-flavor consumer products — domestic brands can make them too. Why does it have to be Coca-Cola?", "sentiment": "negative" },
+        { "personaId": "chenmin", "platform": "WeChat", "time": "13:45", "text": "孩子很喜欢 但是含糖量是不是有点高 给孩子喝有点担心", "translation": "My kid loves it, but isn't the sugar content a bit high? A little worried about giving it to children.", "sentiment": "neutral" },
+        { "personaId": "zhanghao", "platform": "Weibo", "time": "13:46", "text": "凉茶+可乐这个赛道 王老吉早就在做了 不算新东西", "translation": "Herbal tea + cola, this category — Wanglaoji has been doing it for a while. Not really new.", "sentiment": "neutral" },
+        { "personaId": "linxue", "platform": "Douyin", "time": "13:47", "text": "已经看到三个博主都在拍开箱了 这波营销绝对成功", "translation": "Already seeing three influencers doing unboxings. This marketing wave is definitely successful.", "sentiment": "positive" },
+        { "personaId": "wanglei", "platform": "WeChat", "time": "13:49", "text": "我们便利店今天进货已经被抢光 周末再补货", "translation": "Our convenience store sold out today, restocking on the weekend.", "sentiment": "positive" },
+        { "personaId": "wei", "platform": "Xiaohongshu", "time": "13:51", "text": "如果搭配下午茶场景 在白领圈层应该能持续火一段时间", "translation": "If paired with the afternoon-tea moment, it should stay hot in the white-collar segment for a while.", "sentiment": "positive" },
+        { "personaId": "liyang", "platform": "Weibo", "time": "13:52", "text": "其实味道一般 主要是大家在跟风", "translation": "Honestly the taste is just OK, people are mainly following the trend.", "sentiment": "negative" },
+        { "personaId": "chenmin", "platform": "Douyin", "time": "13:54", "text": "送礼装颜值不错 中秋送朋友合适", "translation": "The gift edition looks great. Good for sending to friends at Mid-Autumn.", "sentiment": "positive" },
+        { "personaId": "zhanghao", "platform": "Bilibili", "time": "13:56", "text": "看了配料表 还是化学味道 不会再买", "translation": "Looked at the ingredients list, still chemical taste. Won't buy again.", "sentiment": "negative" },
+        { "personaId": "linxue", "platform": "Xiaohongshu", "time": "13:58", "text": "这个粉色的瓶子 拍照真的太上镜了！！", "translation": "This pink bottle is SO photogenic!!", "sentiment": "positive" }
+      ],
+      "topQuotes": ["这个粉色的瓶子 拍照真的太上镜了！！", "已经看到三个博主都在拍开箱了 这波营销绝对成功"],
+      "insights": [
+        "82% positive among gen-z and millennial women — Xiaohongshu/Douyin photo appeal is the main driver",
+        "Concerns from older personas focus on sugar content and 'foreign vs domestic brand' framing",
+        "Convenience-store distribution (王老吉 logic) is already validating supply"
+      ]
+    },
+    "tesla-price": {
+      "sentiment": { "positive": 58, "neutral": 28, "negative": 14 },
+      "messages": [
+        { "personaId": "zhanghao", "platform": "Weibo", "time": "13:42", "text": "Model Y降价3万 这下早买的车主又要维权了", "translation": "Model Y dropped 30k. Early buyers will be protesting again.", "sentiment": "negative" },
+        { "personaId": "wei", "platform": "Weibo", "time": "13:43", "text": "降价说明销量压力大 比亚迪、问界压力给到位了", "translation": "Price cut means sales pressure. BYD and AITO clearly applied the squeeze.", "sentiment": "neutral" },
+        { "personaId": "liyang", "platform": "Bilibili", "time": "13:44", "text": "终于等到了 之前犹豫问界还是Model Y 现在Y更香", "translation": "Finally waited it out. Was torn between AITO and Model Y. Now Y is more attractive.", "sentiment": "positive" },
+        { "personaId": "linxue", "platform": "Xiaohongshu", "time": "13:46", "text": "新势力车主真的太难了 三个月一降价", "translation": "New-EV-brand owners have it rough — price cut every 3 months.", "sentiment": "negative" },
+        { "personaId": "chenmin", "platform": "WeChat", "time": "13:47", "text": "国产车性价比更高 没必要选特斯拉", "translation": "Domestic EVs have better value. No need to choose Tesla.", "sentiment": "negative" },
+        { "personaId": "wanglei", "platform": "WeChat", "time": "13:49", "text": "我们这边4S店今天试驾排到晚上 实打实有效果", "translation": "At our local dealer, test drives are booked till evening. Real impact.", "sentiment": "positive" },
+        { "personaId": "wei", "platform": "Xiaohongshu", "time": "13:51", "text": "这个价位段 Model Y还是品牌力最强 准备入手", "translation": "At this price tier, Model Y still has the strongest brand. Planning to buy.", "sentiment": "positive" },
+        { "personaId": "zhanghao", "platform": "Bilibili", "time": "13:53", "text": "保值率会进一步下降 二手商收车要打折了", "translation": "Resale value will drop further. Used-car dealers will discount their buy prices.", "sentiment": "neutral" },
+        { "personaId": "liyang", "platform": "Weibo", "time": "13:55", "text": "马斯克的中国战略很聪明 该降就降", "translation": "Musk's China strategy is smart — cut prices when needed.", "sentiment": "positive" },
+        { "personaId": "chenmin", "platform": "Douyin", "time": "13:57", "text": "买车还是看后续服务 不只是价格", "translation": "Buying a car is about service afterwards, not just price.", "sentiment": "neutral" },
+        { "personaId": "linxue", "platform": "Douyin", "time": "13:59", "text": "颜色还是那几个老款 没新意", "translation": "Same old colors as before, nothing new.", "sentiment": "negative" },
+        { "personaId": "wanglei", "platform": "Weibo", "time": "14:01", "text": "降价对市场是好事 整个EV行业都会跟进", "translation": "Price cuts are good for the market. The whole EV industry will follow.", "sentiment": "positive" }
+      ],
+      "topQuotes": ["Model Y降价3万 这下早买的车主又要维权了", "国产车性价比更高 没必要选特斯拉"],
+      "insights": [
+        "Mixed reception — 58% positive but vocal minority highlights early-buyer rights protests",
+        "Domestic EV competition (BYD, AITO/HUAWEI) is the dominant counter-narrative",
+        "Tier-1 city white collar still values Tesla brand at this price point"
+      ]
+    },
+    "olympic-ad": {
+      "sentiment": { "positive": 79, "neutral": 16, "negative": 5 },
+      "messages": [
+        { "personaId": "liyang", "platform": "Bilibili", "time": "13:42", "text": "看完直接起鸡皮疙瘩 中国队这次必赢！", "translation": "Got goosebumps watching it. Team China is going to win this time!", "sentiment": "positive" },
+        { "personaId": "wei", "platform": "Weibo", "time": "13:43", "text": "情绪点抓得很准 配合奥运周期会持续发酵", "translation": "Hits the emotional beats perfectly. Will keep building with the Olympic cycle.", "sentiment": "positive" },
+        { "personaId": "linxue", "platform": "Xiaohongshu", "time": "13:44", "text": "鞋子真的好看 已经下单同款", "translation": "The shoes are really good-looking. Already ordered the same pair.", "sentiment": "positive" },
+        { "personaId": "chenmin", "platform": "WeChat", "time": "13:45", "text": "传递的体育精神很正能量 适合全家观看", "translation": "The sportsmanship message is very positive energy. Good for the whole family to watch.", "sentiment": "positive" },
+        { "personaId": "zhanghao", "platform": "Bilibili", "time": "13:47", "text": "音乐用得好 BGM一响情绪就上来了", "translation": "Great use of music. BGM kicks in and the emotion swells.", "sentiment": "positive" },
+        { "personaId": "wanglei", "platform": "WeChat", "time": "13:48", "text": "我儿子看完一直问能不能买这双鞋", "translation": "My son keeps asking if we can buy those shoes after watching.", "sentiment": "positive" },
+        { "personaId": "liyang", "platform": "Weibo", "time": "13:50", "text": "国货品牌也该这么拍 别只让国际品牌赚情怀钱", "translation": "Domestic brands should make ads like this. Don't let international brands monopolize patriotic feelings.", "sentiment": "neutral" },
+        { "personaId": "wei", "platform": "Xiaohongshu", "time": "13:52", "text": "这种叙事在白领群体里反而有共鸣 不只是给学生看的", "translation": "This narrative resonates with white-collar workers too, not just students.", "sentiment": "positive" },
+        { "personaId": "chenmin", "platform": "Douyin", "time": "13:54", "text": "唯一觉得就是结尾稍微有点煽情 但整体很好", "translation": "Only thing is the ending was slightly over-emotional, but overall great.", "sentiment": "neutral" },
+        { "personaId": "zhanghao", "platform": "Weibo", "time": "13:56", "text": "技术上拍得不错 镜头语言成熟", "translation": "Technically well-shot. Mature cinematography.", "sentiment": "positive" },
+        { "personaId": "linxue", "platform": "Douyin", "time": "13:58", "text": "已经看到三十个博主在二创了 病毒传播稳了", "translation": "Already seeing 30 creators making remixes. Viral spread is locked in.", "sentiment": "positive" },
+        { "personaId": "wanglei", "platform": "Weibo", "time": "14:00", "text": "支持 这种正向品牌内容应该多一些", "translation": "Support. We need more positive brand content like this.", "sentiment": "positive" }
+      ],
+      "topQuotes": ["看完直接起鸡皮疙瘩 中国队这次必赢！", "国货品牌也该这么拍 别只让国际品牌赚情怀钱"],
+      "insights": [
+        "79% positive — strongest cross-generational alignment of the three scenarios",
+        "Patriotic framing resonates with gen-z most strongly (Bilibili/Weibo)",
+        "Mild backlash from 'why not domestic brands' angle — manageable but worth flagging"
+      ]
+    }
+  }
+}

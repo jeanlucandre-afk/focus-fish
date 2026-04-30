@@ -1,0 +1,120 @@
+{
+  "code": "emerging",
+  "name": "Emerging Markets",
+  "nameLocal": "BR · MX · ID · ZA",
+  "flag": "🌐",
+  "language": "en/pt/es/id",
+  "platforms": ["WhatsApp", "Twitter/X", "Local press", "LinkedIn"],
+  "demographics": { "genZ": 26, "millennial": 36, "genX": 24, "boomer": 14 },
+  "personas": [
+    { "id": "maria", "name": "Maria Aguilera", "nameRoman": "Maria Aguilera", "age": 34, "role": "Small business owner / urban grocer", "city": "São Paulo", "stakeholderRole": "consumer", "platforms": ["WhatsApp", "Twitter/X"], "values": ["Family-first", "Frugal"] },
+    { "id": "arif", "name": "Arif Hidayat", "nameRoman": "Arif Hidayat", "age": 29, "role": "Sustainability journalist", "city": "Jakarta", "stakeholderRole": "consumer", "platforms": ["Twitter/X", "Local press"], "values": ["Eco-aware", "Career-driven"] },
+    { "id": "juan", "name": "Juan Hernández", "nameRoman": "Juan Hernández", "age": 41, "role": "Mexican packaging supplier", "city": "Monterrey", "stakeholderRole": "partner", "platforms": ["LinkedIn", "WhatsApp"], "values": ["Career-driven", "Frugal"] },
+    { "id": "lucia", "name": "Lúcia Fernandes", "nameRoman": "Lúcia Fernandes", "age": 32, "role": "Sustainability journalist, Folha SP", "city": "São Paulo", "stakeholderRole": "press", "platforms": ["Twitter/X", "Folha", "Local press"], "values": ["Eco-aware", "Career-driven"] },
+    { "id": "sipho", "name": "Sipho Ndlovu", "nameRoman": "Sipho Ndlovu", "age": 36, "role": "Climate Action Network Africa Coordinator", "city": "Johannesburg", "stakeholderRole": "ngo", "platforms": ["Twitter/X", "WhatsApp"], "values": ["Eco-aware", "Career-driven"] }
+  ],
+  "scenarios": {
+    "schwarz-co2": {
+      "messages": [
+        { "personaId": "maria", "stakeholderRole": "consumer", "platform": "WhatsApp", "time": "12:42", "text": "Aqui em São Paulo a conversa é sobre preço e emprego, não sobre relatório de carbono de uma empresa europeia. Mas se eles realmente reduzirem custos via energia limpa, isso pode chegar até o preço.", "translation": "In São Paulo the conversation is about price and jobs, not a European company's carbon report. But if they really cut costs via clean energy, it might reach prices.", "sentiment": "neutral" },
+        { "personaId": "arif", "stakeholderRole": "consumer", "platform": "Twitter/X", "time": "13:14", "text": "Schwarz Group's CO₂ report is detailed for European standards. Indonesia's largest retailers don't disclose at this level. Worth covering as a model — but with critique of regional double-standards.", "sentiment": "neutral" },
+        { "personaId": "juan", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "13:30", "text": "As a mid-tier Mexican packaging supplier, the Scope 3 expectations cascading down concern me. We don't have an ESG team. If Schwarz wants suppliers to match SBTi reporting, they need to fund the transition.", "sentiment": "negative" },
+        { "personaId": "maria", "stakeholderRole": "consumer", "platform": "WhatsApp", "time": "13:48", "text": "Lidl tem loja aqui? Não. Então isso é notícia europeia para mim. Volto ao trabalho.", "translation": "Lidl have a store here? No. So this is European news for me. Back to work.", "sentiment": "neutral" },
+        { "personaId": "arif", "stakeholderRole": "consumer", "platform": "Local press", "time": "14:00", "text": "Best lessons for ASEAN retailers from Schwarz Group's voluntary disclosure: standardize Scope 3, commission independent audit, set timeline-bound targets. Indonesia's top 10 retailers should publish equivalents.", "sentiment": "positive" },
+        { "personaId": "juan", "stakeholderRole": "partner", "platform": "WhatsApp", "time": "14:15", "text": "Hablé con dos colegas en empaque. Todos preocupados. Si los grandes europeos exigen estos estándares y no los financian, los proveedores latinoamericanos quedan fuera.", "translation": "Talked to two colleagues in packaging. All worried. If big Europeans demand these standards and don't fund them, Latin American suppliers get cut out.", "sentiment": "negative" },
+        { "personaId": "lucia", "stakeholderRole": "press", "platform": "Folha", "time": "13:08", "text": "Schwarz Group, dona da Lidl, divulga relatório CO₂ profundo. Para o setor brasileiro de varejo, é referência sobre como divulgar Scope 3.", "translation": "Schwarz Group, owner of Lidl, releases deep CO₂ report. For Brazil's retail sector, it's a reference on how to disclose Scope 3.", "sentiment": "positive" },
+        { "personaId": "sipho", "stakeholderRole": "ngo", "platform": "Twitter/X", "time": "13:55", "text": "Schwarz's disclosure raises the bar globally. African retailers should publish equivalents. CAN Africa watching for follow-through on coal-sourcing exit.", "sentiment": "neutral" }
+      ],
+      "cells": {
+        "consumer": {
+          "sentiment": -4,
+          "decisionImpact": { "label": "Likelihood to engage publicly", "delta": -2, "unit": "%" },
+          "themes": [
+            "Low awareness of Schwarz Group in markets without Lidl/Kaufland presence",
+            "Climate-aware press treats it as model worth analyzing critically",
+            "Local economic concerns (price, jobs) dominate over emissions narrative"
+          ],
+          "topQuotes": [
+            "Best lessons for ASEAN retailers from Schwarz Group's voluntary disclosure: standardize Scope 3, commission independent audit.",
+            "Lidl tem loja aqui? Não. Então isso é notícia europeia para mim."
+          ],
+          "risks": [
+            "Story doesn't travel beyond climate journalism niches (low strategic priority)",
+            "Risk of looking tone-deaf if EM messaging emphasizes carbon over jobs"
+          ],
+          "opportunities": [
+            "Brief 5-7 sustainability journalists in BR/MX/ID/ZA — they'll write thoughtful pieces",
+            "Don't push consumer-facing campaigns in non-Lidl markets",
+            "Co-author piece with one EM journalist as comparative-disclosure model"
+          ]
+        },
+        "press": {
+          "sentiment": 14,
+          "decisionImpact": { "label": "Likelihood of comparative coverage", "delta": 8, "unit": "%" },
+          "themes": [
+            "EM sustainability journalists treat Schwarz as model worth analyzing",
+            "Comparative angle: 'why aren't our retailers doing this?' is the journalistic frame",
+            "Reach is niche but high-quality"
+          ],
+          "topQuotes": [
+            "Para o setor brasileiro de varejo, é referência sobre como divulgar Scope 3.",
+            "Best lessons for ASEAN retailers from Schwarz Group's voluntary disclosure."
+          ],
+          "risks": [
+            "Story dies fast outside sustainability beat in EM markets (low strategic priority)",
+            "Without local angle, doesn't travel beyond climate-journalism niches"
+          ],
+          "opportunities": [
+            "Brief 5-7 EM sustainability journalists with local-market lens",
+            "Co-author piece with one BR/MX/ID journalist as comparative case",
+            "Translate executive summary into PT/ES/ID for press kit"
+          ]
+        },
+        "ngo": {
+          "sentiment": -8,
+          "decisionImpact": { "label": "Likelihood of public alignment with EU NGOs", "delta": 18, "unit": "%" },
+          "themes": [
+            "CAN Africa and Latin American climate NGOs watching for coal-exit follow-through",
+            "Disclosure raises the bar globally — pressure on local retailers indirectly",
+            "Less aggressive than European NGO posture, more comparative"
+          ],
+          "topQuotes": [
+            "Schwarz's disclosure raises the bar globally.",
+            "CAN Africa watching for follow-through on coal-sourcing exit."
+          ],
+          "risks": [
+            "EM NGOs join EU coalition open letter (medium)",
+            "Coal-sourcing legacy story travels via Climate Action Network (medium)"
+          ],
+          "opportunities": [
+            "Engage CAN Africa + LatAm regional coordinators on coal-exit roadmap",
+            "Joint statement with regional NGO partner on supplier transition",
+            "Publish supplier-transition fund details in PT/ES alongside EU framing"
+          ]
+        },
+        "partner": {
+          "sentiment": -16,
+          "decisionImpact": { "label": "Likelihood to continue partnership", "delta": -8, "unit": "%" },
+          "themes": [
+            "Scope 3 cascade is most painful for emerging-market suppliers",
+            "Without transition funding, suppliers feel they'll be cut out",
+            "Concerns travel via WhatsApp — supplier networks talk fast"
+          ],
+          "topQuotes": [
+            "If Schwarz wants suppliers to match SBTi reporting, they need to fund the transition.",
+            "Si los grandes europeos exigen estos estándares y no los financian, los proveedores latinoamericanos quedan fuera."
+          ],
+          "risks": [
+            "Loss of long-term EM supplier relationships (high — relationship cost > audit cost)",
+            "Reputational risk if framed as 'climate colonialism' (medium — already brewing on Twitter)"
+          ],
+          "opportunities": [
+            "Announce a EM supplier sustainability transition fund alongside the report",
+            "Pilot shared-audit infrastructure with 5 mid-tier suppliers",
+            "Cohort program for supplier ESG capacity-building (Schwarz funds + verifies)"
+          ]
+        }
+      }
+    }
+  }
+}

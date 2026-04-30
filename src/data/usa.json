@@ -1,0 +1,88 @@
+{
+  "code": "usa",
+  "name": "United States",
+  "nameLocal": "United States",
+  "flag": "🇺🇸",
+  "language": "en-US",
+  "platforms": ["Twitter/X", "Reddit", "Instagram", "TikTok", "YouTube"],
+  "demographics": { "genZ": 22, "millennial": 30, "genX": 25, "boomer": 23 },
+  "personas": [
+    { "id": "sarah", "name": "Sarah Chen", "nameRoman": "Sarah Chen", "age": 31, "role": "UX Researcher", "city": "Austin, TX", "platforms": ["Twitter/X", "Instagram", "Reddit"], "values": ["Career-driven", "Eco-aware", "Brand-conscious"] },
+    { "id": "marcus", "name": "Marcus Williams", "nameRoman": "Marcus Williams", "age": 38, "role": "High School Teacher", "city": "Atlanta, GA", "platforms": ["Twitter/X", "YouTube", "Reddit"], "values": ["Family-first", "Frugal"] },
+    { "id": "jamie", "name": "Jamie Rodriguez", "nameRoman": "Jamie Rodriguez", "age": 22, "role": "College Student", "city": "Los Angeles, CA", "platforms": ["TikTok", "Instagram", "Reddit"], "values": ["Trend-forward", "Eco-aware"] },
+    { "id": "linda", "name": "Linda Park", "nameRoman": "Linda Park", "age": 45, "role": "Healthcare Admin", "city": "Chicago, IL", "platforms": ["Instagram", "YouTube"], "values": ["Family-first", "Brand-conscious"] },
+    { "id": "tyler", "name": "Tyler Brooks", "nameRoman": "Tyler Brooks", "age": 27, "role": "Startup Engineer", "city": "Seattle, WA", "platforms": ["Twitter/X", "Reddit", "YouTube"], "values": ["Tech-savvy", "Skeptical"] },
+    { "id": "dolores", "name": "Dolores Hernandez", "nameRoman": "Dolores Hernandez", "age": 58, "role": "Retired Nurse", "city": "Phoenix, AZ", "platforms": ["YouTube", "Instagram"], "values": ["Family-first", "Frugal"] }
+  ],
+  "scenarios": {
+    "coke-launch": {
+      "sentiment": { "positive": 41, "neutral": 36, "negative": 23 },
+      "messages": [
+        { "personaId": "tyler", "platform": "Twitter/X", "time": "13:42", "text": "another flavor experiment from coke. lychee. ok. who asked for this exactly", "sentiment": "negative" },
+        { "personaId": "jamie", "platform": "TikTok", "time": "13:43", "text": "ngl the bottle is cute but the drink itself? meh. tastes like cough syrup that went to therapy", "sentiment": "negative" },
+        { "personaId": "sarah", "platform": "Instagram", "time": "13:44", "text": "Tried it. Surprisingly refreshing. Reminds me of bubble tea shops in Taipei. 7/10", "sentiment": "positive" },
+        { "personaId": "marcus", "platform": "Reddit", "time": "13:45", "text": "Coke knows what they're doing with these LTOs. They never sell — they just create FOMO. The 'limited edition' is the real product.", "sentiment": "neutral" },
+        { "personaId": "linda", "platform": "Instagram", "time": "13:46", "text": "My daughter wanted to try it for the bottle alone 🤣 we'll see if it survives a week in the fridge", "sentiment": "neutral" },
+        { "personaId": "dolores", "platform": "YouTube", "time": "13:48", "text": "Why mess with a classic? Coca-Cola was perfect 50 years ago and it's perfect now.", "sentiment": "negative" },
+        { "personaId": "jamie", "platform": "Instagram", "time": "13:50", "text": "tbh the marketing is solid. saw it on a billboard, on tiktok, on a starbucks queue ad in like 2 hours", "sentiment": "neutral" },
+        { "personaId": "sarah", "platform": "Twitter/X", "time": "13:52", "text": "Lychee Coke is a stealth play for the asian-american market. Smart. They're not advertising the cultural angle but it's there", "sentiment": "positive" },
+        { "personaId": "tyler", "platform": "Reddit", "time": "13:54", "text": "ingredient list is rough. high fructose corn syrup + 'natural flavor' which means literally anything. hard pass.", "sentiment": "negative" },
+        { "personaId": "marcus", "platform": "YouTube", "time": "13:56", "text": "Picked one up for $2.99 at the gas station. Tastes fine. Not buying again but no regrets.", "sentiment": "neutral" },
+        { "personaId": "linda", "platform": "Instagram", "time": "13:58", "text": "Found it at Costco in a 24-pack. That's how you know they're serious about this launch.", "sentiment": "positive" },
+        { "personaId": "jamie", "platform": "TikTok", "time": "14:00", "text": "lychee coke + vodka is actually slappin. that's the only review you need", "sentiment": "positive" }
+      ],
+      "topQuotes": ["lychee coke + vodka is actually slappin. that's the only review you need", "Why mess with a classic? Coca-Cola was perfect 50 years ago and it's perfect now."],
+      "insights": [
+        "41% positive — far cooler than China. Reddit/Twitter skepticism dominates",
+        "Health/ingredient concerns are louder than cultural enthusiasm here",
+        "The cocktail-mixer angle is a sleeper opportunity for gen-z"
+      ]
+    },
+    "tesla-price": {
+      "sentiment": { "positive": 47, "neutral": 23, "negative": 30 },
+      "messages": [
+        { "personaId": "tyler", "platform": "Twitter/X", "time": "13:42", "text": "Tesla cuts Model Y by $5k. me, who bought one 4 weeks ago: 🙃", "sentiment": "negative" },
+        { "personaId": "sarah", "platform": "Reddit", "time": "13:43", "text": "This is the third price cut this year. They're clearly defending market share against the Chinese imports and Hyundai", "sentiment": "neutral" },
+        { "personaId": "marcus", "platform": "YouTube", "time": "13:45", "text": "Cool but I'm still not paying $40k+ for a car that needs an app to work and gets bricked if you skip a software update", "sentiment": "negative" },
+        { "personaId": "jamie", "platform": "TikTok", "time": "13:46", "text": "tesla owners on twitter today be like 'i didn't buy a car i bought a depreciating beta test'", "sentiment": "negative" },
+        { "personaId": "linda", "platform": "Instagram", "time": "13:48", "text": "Honestly tempted. The Y has been on my list. This price drop might be the push.", "sentiment": "positive" },
+        { "personaId": "dolores", "platform": "YouTube", "time": "13:50", "text": "Electric cars still don't work for road trips. My grandson disagrees but I've seen the charging stations in Arizona.", "sentiment": "neutral" },
+        { "personaId": "tyler", "platform": "Reddit", "time": "13:52", "text": "the secondhand market just got destroyed. anyone with a 2023 Y is underwater on their loan now", "sentiment": "negative" },
+        { "personaId": "sarah", "platform": "Twitter/X", "time": "13:54", "text": "Lower price + tax credit = strongest value prop in the segment right now. Even haters have to admit this.", "sentiment": "positive" },
+        { "personaId": "marcus", "platform": "Reddit", "time": "13:56", "text": "Wife and I test drove one last weekend. With this price cut we're seriously considering it. The autopilot demo blew her mind.", "sentiment": "positive" },
+        { "personaId": "jamie", "platform": "Instagram", "time": "13:58", "text": "obvi influencers all posting about it within 5 minutes. tesla pr machine never stops", "sentiment": "neutral" },
+        { "personaId": "linda", "platform": "YouTube", "time": "14:00", "text": "Watched a 20 min review. The interior is too minimal for me. Where are the buttons?", "sentiment": "neutral" },
+        { "personaId": "dolores", "platform": "Instagram", "time": "14:02", "text": "I'll stick with my Toyota. 200k miles and counting.", "sentiment": "negative" }
+      ],
+      "topQuotes": ["tesla owners on twitter today be like 'i didn't buy a car i bought a depreciating beta test'", "Lower price + tax credit = strongest value prop in the segment right now. Even haters have to admit this."],
+      "insights": [
+        "47% positive but heavy negative tail — politicized sentiment around the brand",
+        "Existing-owner backlash on resale value is loudest signal",
+        "Tax-credit + price drop combo wins price-sensitive moderates"
+      ]
+    },
+    "olympic-ad": {
+      "sentiment": { "positive": 62, "neutral": 24, "negative": 14 },
+      "messages": [
+        { "personaId": "sarah", "platform": "Twitter/X", "time": "13:42", "text": "OK Nike's Olympic spot is genuinely good. The shot of the kid running through the rain at 4am? chef's kiss", "sentiment": "positive" },
+        { "personaId": "marcus", "platform": "YouTube", "time": "13:44", "text": "I show this kind of ad to my students. It's how you talk about effort without being corny.", "sentiment": "positive" },
+        { "personaId": "jamie", "platform": "TikTok", "time": "13:45", "text": "the music choice is everything. it's not even subtle marketing it's just vibes and i'm there for it", "sentiment": "positive" },
+        { "personaId": "tyler", "platform": "Reddit", "time": "13:47", "text": "It's a Nike ad. They've made this exact ad every 4 years since 1996. Effective? Yes. Original? Lol", "sentiment": "neutral" },
+        { "personaId": "linda", "platform": "Instagram", "time": "13:49", "text": "Got a little teary watching with my son. Going to take him to track practice early this week.", "sentiment": "positive" },
+        { "personaId": "dolores", "platform": "YouTube", "time": "13:51", "text": "My kind of ad. Real people sweating, no glitz. Reminds me of the 80s commercials.", "sentiment": "positive" },
+        { "personaId": "tyler", "platform": "Twitter/X", "time": "13:53", "text": "Nike's brand voice is a $30 billion competitive advantage. This ad will move shoes. Period.", "sentiment": "positive" },
+        { "personaId": "marcus", "platform": "Reddit", "time": "13:55", "text": "If only their factory practices matched the messaging. Beautiful ad, complicated company.", "sentiment": "negative" },
+        { "personaId": "sarah", "platform": "Instagram", "time": "13:57", "text": "Annoying that the actual shoe in the ad is $220 but the message lands. Classic Nike sleight of hand", "sentiment": "neutral" },
+        { "personaId": "jamie", "platform": "Instagram", "time": "13:59", "text": "saved this ad to watch when i don't want to go to the gym tomorrow. it'll work.", "sentiment": "positive" },
+        { "personaId": "linda", "platform": "YouTube", "time": "14:01", "text": "Nike still got it. Adidas hasn't made a campaign this good in years.", "sentiment": "positive" },
+        { "personaId": "dolores", "platform": "Instagram", "time": "14:03", "text": "Sharing with my church group. Good for the kids to see this kind of dedication.", "sentiment": "positive" }
+      ],
+      "topQuotes": ["the music choice is everything. it's not even subtle marketing it's just vibes and i'm there for it", "If only their factory practices matched the messaging. Beautiful ad, complicated company."],
+      "insights": [
+        "62% positive — broad demographic appeal, slight cynic-tax on Twitter/Reddit",
+        "Strongest emotional resonance came from boomer + parent personas",
+        "Classic 'Nike does Nike' formula still works but originality criticism present"
+      ]
+    }
+  }
+}

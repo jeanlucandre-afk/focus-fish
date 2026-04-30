@@ -1,0 +1,173 @@
+{
+  "code": "eu",
+  "name": "EU (broader)",
+  "nameLocal": "European Union",
+  "flag": "🇪🇺",
+  "language": "en/fr/it/pl",
+  "platforms": ["LinkedIn", "Politico", "Reuters", "EURACTIV", "Twitter/X"],
+  "demographics": { "genZ": 16, "millennial": 30, "genX": 30, "boomer": 24 },
+  "personas": [
+    { "id": "marie", "name": "Marie Dubois", "nameRoman": "Marie Dubois", "age": 41, "role": "EU Sustainability Policy Analyst", "city": "Brussels", "stakeholderRole": "consumer", "platforms": ["LinkedIn", "Politico", "Twitter/X"], "values": ["Eco-aware", "Career-driven"] },
+    { "id": "giulia", "name": "Giulia Romano", "nameRoman": "Giulia Romano", "age": 35, "role": "Owner, Italian organic dairy supplier", "city": "Bologna", "stakeholderRole": "partner", "platforms": ["LinkedIn", "EURACTIV"], "values": ["Eco-aware", "Family-first", "Career-driven"] },
+    { "id": "tomasz", "name": "Tomasz Kowalski", "nameRoman": "Tomasz Kowalski", "age": 49, "role": "Director, Polish logistics partner", "city": "Warsaw", "stakeholderRole": "partner", "platforms": ["LinkedIn"], "values": ["Frugal", "Career-driven"] },
+    { "id": "elena", "name": "Elena Costa", "nameRoman": "Elena Costa", "age": 27, "role": "Climate journalist, freelance", "city": "Madrid", "stakeholderRole": "consumer", "platforms": ["Twitter/X", "Reuters", "Substack"], "values": ["Eco-aware", "Skeptical"] },
+    { "id": "sophie", "name": "Sophie Laurent", "nameRoman": "Sophie Laurent", "age": 33, "role": "Politico Brussels Reporter", "city": "Brussels", "stakeholderRole": "press", "platforms": ["Twitter/X", "Politico", "EURACTIV"], "values": ["Career-driven", "Eco-aware", "Skeptical"] },
+    { "id": "jean-claude", "name": "Jean-Claude Bouvier", "nameRoman": "Jean-Claude Bouvier", "age": 47, "role": "European Commission DG-CLIMA Officer", "city": "Brussels", "stakeholderRole": "regulator", "platforms": ["LinkedIn", "Politico"], "values": ["Career-driven", "Eco-aware"] },
+    { "id": "henrik", "name": "Henrik Andersen", "nameRoman": "Henrik Andersen", "age": 41, "role": "Nordic ESG Fund Manager", "city": "Copenhagen", "stakeholderRole": "investor", "platforms": ["LinkedIn", "Bloomberg", "Reuters"], "values": ["Career-driven", "Brand-conscious"] },
+    { "id": "cristina", "name": "Cristina Petrescu", "nameRoman": "Cristina Petrescu", "age": 38, "role": "Climate Action Network EU Coordinator", "city": "Brussels", "stakeholderRole": "ngo", "platforms": ["Twitter/X", "EURACTIV"], "values": ["Eco-aware", "Career-driven"] }
+  ],
+  "scenarios": {
+    "schwarz-co2": {
+      "messages": [
+        { "personaId": "marie", "stakeholderRole": "consumer", "platform": "LinkedIn", "time": "10:44", "text": "Schwarz Group's Scope 3 inclusion sets a benchmark for private retailers. Brussels watching whether other large unlisted companies will follow.", "sentiment": "positive" },
+        { "personaId": "elena", "stakeholderRole": "consumer", "platform": "Twitter/X", "time": "10:50", "text": "Schwarz published an emissions report. Quick scan: ambition is moderate, but it's auditable. Better than 90% of comparables. Don't applaud yet — track the deltas annually.", "sentiment": "neutral" },
+        { "personaId": "giulia", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "11:00", "text": "As an organic dairy supplier this is fantastic news. We're already SBTi-aligned — partnership leverage just grew significantly.", "sentiment": "positive" },
+        { "personaId": "tomasz", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "11:08", "text": "Solid step from Schwarz, but cascading Scope 3 requirements will hit Eastern European logistics partners hardest. We need transition support, not just compliance demands.", "sentiment": "negative" },
+        { "personaId": "marie", "stakeholderRole": "consumer", "platform": "Politico", "time": "11:14", "text": "Will reference this report in upcoming CSRD reviews — it's the kind of voluntary disclosure regulators want to make standard.", "sentiment": "positive" },
+        { "personaId": "elena", "stakeholderRole": "consumer", "platform": "Substack", "time": "11:22", "text": "Compared to Carrefour and Tesco, Schwarz is leading on disclosure. But \"leading the laggards\" is still laggard territory at sector level.", "sentiment": "neutral" },
+        { "personaId": "giulia", "stakeholderRole": "partner", "platform": "EURACTIV", "time": "11:28", "text": "If they consolidate suppliers around Scope 3 standards, we'll see a competitive advantage for Italian sustainability-first producers like ours.", "sentiment": "positive" },
+        { "personaId": "tomasz", "stakeholderRole": "partner", "platform": "LinkedIn", "time": "11:35", "text": "Asking the obvious: who pays for the audit infrastructure smaller suppliers will need? If it's us, expect price increases up the chain.", "sentiment": "negative" },
+        { "personaId": "sophie", "stakeholderRole": "press", "platform": "Politico", "time": "10:55", "text": "Schwarz Group's voluntary Scope 3 disclosure is the most concrete pre-CSRD move from a private European retailer. Brussels is watching.", "sentiment": "positive" },
+        { "personaId": "sophie", "stakeholderRole": "press", "platform": "Twitter/X", "time": "12:14", "text": "Asked the press team about Q4 audit. They confirmed an audit roadmap is in development. Story develops.", "sentiment": "neutral" },
+        { "personaId": "jean-claude", "stakeholderRole": "regulator", "platform": "LinkedIn", "time": "11:32", "text": "Schwarz Group's report is an exemplary voluntary disclosure. We will reference it in upcoming CSRD implementation guidance.", "sentiment": "positive" },
+        { "personaId": "henrik", "stakeholderRole": "investor", "platform": "Bloomberg", "time": "11:18", "text": "From a Nordic ESG-fund perspective: Schwarz's depth of disclosure pushes the private-retailer baseline materially. Pricing this in.", "sentiment": "positive" },
+        { "personaId": "cristina", "stakeholderRole": "ngo", "platform": "Twitter/X", "time": "11:46", "text": "Disclosure is necessary but not sufficient. CAN-EU will publish a fact-check within 10 days. Specific concern: lack of binding 1.5°C-aligned targets.", "sentiment": "negative" }
+      ],
+      "cells": {
+        "consumer": {
+          "sentiment": 8,
+          "decisionImpact": { "label": "Likelihood to support / cite publicly", "delta": 14, "unit": "%" },
+          "themes": [
+            "Voluntary disclosure ahead of CSRD requirements is regulator-positive",
+            "Ambition is moderate, but auditability is the differentiator",
+            "Track annual deltas — applaud only on follow-through"
+          ],
+          "topQuotes": [
+            "Schwarz Group's Scope 3 inclusion sets a benchmark for private retailers.",
+            "Compared to Carrefour and Tesco, Schwarz is leading on disclosure."
+          ],
+          "risks": [
+            "Brussels expectations rise after this — silence next year reads as backsliding (medium)",
+            "Climate journalists will benchmark every quarter (low risk if numbers improve)"
+          ],
+          "opportunities": [
+            "Brief EU policy team — referenceable in CSRD/CSDDD discussions",
+            "Pre-brief 3 climate journalists with reduction-roadmap exclusive",
+            "Build relationship with Brussels affairs around Scope 3 best practice"
+          ]
+        },
+        "partner": {
+          "sentiment": 18,
+          "decisionImpact": { "label": "Likelihood to continue partnership", "delta": 9, "unit": "%" },
+          "themes": [
+            "Already-compliant suppliers see competitive uplift",
+            "Smaller and Eastern European partners face compliance burden",
+            "Cost cascade up the supply chain is the medium-term concern"
+          ],
+          "topQuotes": [
+            "If they consolidate suppliers around Scope 3 standards, we'll see a competitive advantage for Italian sustainability-first producers like ours.",
+            "Asking the obvious: who pays for the audit infrastructure smaller suppliers will need?"
+          ],
+          "risks": [
+            "Eastern European supplier churn if no transition support (medium)",
+            "Hidden cost increases via supplier price escalation (medium)"
+          ],
+          "opportunities": [
+            "Premium-tier supplier program for SBTi-aligned partners",
+            "Joint cross-supplier sustainability case-study with top Italian/Spanish partners",
+            "Audit-cost-share pilot with mid-tier Eastern European partners"
+          ]
+        },
+        "press": {
+          "sentiment": 16,
+          "decisionImpact": { "label": "Likelihood of positive coverage", "delta": 12, "unit": "%" },
+          "themes": [
+            "Politico, Reuters, EURACTIV see this as a Brussels-relevant story",
+            "Audit roadmap is the open-question shaping coverage",
+            "Pre-CSRD framing is the journalistic angle"
+          ],
+          "topQuotes": [
+            "Schwarz Group's voluntary Scope 3 disclosure is the most concrete pre-CSRD move from a private European retailer.",
+            "Asked the press team about Q4 audit. They confirmed an audit roadmap is in development."
+          ],
+          "risks": [
+            "Story dies in 48h without sustained briefing (low)",
+            "Audit gap becomes lead paragraph if not addressed within a week (medium)"
+          ],
+          "opportunities": [
+            "Pre-brief 5 Brussels reporters with embargoed audit-roadmap details",
+            "Background CEO interview with Politico Sustainability newsletter",
+            "Op-ed positioning as 'private-sector CSRD blueprint'"
+          ]
+        },
+        "regulator": {
+          "sentiment": 36,
+          "decisionImpact": { "label": "Regulatory goodwill", "delta": "+0.8", "unit": "/5" },
+          "themes": [
+            "European Commission sees Schwarz as voluntary CSRD pioneer",
+            "Reference case in upcoming implementation guidance",
+            "Strong relationship-building moment with Brussels institutions"
+          ],
+          "topQuotes": [
+            "Schwarz Group's report is an exemplary voluntary disclosure. We will reference it in upcoming CSRD implementation guidance.",
+            "Sets a benchmark for private retailers ahead of mandatory disclosure."
+          ],
+          "risks": [
+            "Policy expectations rise — silence in 2026 reads as backsliding (medium)",
+            "Other regulators may use Schwarz as floor for cross-sector mandates (low)"
+          ],
+          "opportunities": [
+            "Brussels affairs team builds relationship with DG-CLIMA + DG-ENVI advisors",
+            "Position Schwarz as private-retailer CSRD reference in policy submissions",
+            "Joint best-practice paper with EU Commission referencing the report"
+          ]
+        },
+        "investor": {
+          "sentiment": 22,
+          "decisionImpact": { "label": "ESG fund inclusion likelihood", "delta": 11, "unit": "%" },
+          "themes": [
+            "Nordic + Continental ESG funds upgrade Schwarz exposure",
+            "Disclosure depth raises private-retailer baseline materially",
+            "Pricing the upgrade in over the next quarter"
+          ],
+          "topQuotes": [
+            "Nordic ESG-fund perspective: Schwarz's depth of disclosure pushes the private-retailer baseline materially.",
+            "Pricing this in."
+          ],
+          "risks": [
+            "Without audit by mid-2026, ESG inclusion stalls (medium)",
+            "Nordic funds will benchmark Schwarz against Carrefour/Tesco quarterly"
+          ],
+          "opportunities": [
+            "Dedicated investor day Q4 with ESG-fund managers",
+            "Sustainability-linked debt issuance referencing the report",
+            "Joint PR with 2-3 ESG funds endorsing the disclosure approach"
+          ]
+        },
+        "ngo": {
+          "sentiment": -22,
+          "decisionImpact": { "label": "Likelihood of joint open letter", "delta": 28, "unit": "%" },
+          "themes": [
+            "Climate Action Network EU coordinating fact-check campaign",
+            "Specific concern: lack of 1.5°C-aligned binding targets",
+            "Disclosure-without-targets framing is the attack vector"
+          ],
+          "topQuotes": [
+            "Disclosure is necessary but not sufficient. CAN-EU will publish a fact-check within 10 days.",
+            "Specific concern: lack of binding 1.5°C-aligned targets."
+          ],
+          "risks": [
+            "CAN-EU coordinated fact-check within 10 days (high)",
+            "Joint NGO open letter signed by 8-12 climate orgs (medium)",
+            "Public-attack campaign with #SchwarzGreenwash framing (medium)"
+          ],
+          "opportunities": [
+            "Pre-engage CAN-EU and partner NGOs with reduction-target draft",
+            "Commit publicly to 1.5°C-aligned targets in next disclosure cycle",
+            "Independent NGO advisory board for the next reporting cycle"
+          ]
+        }
+      }
+    }
+  }
+}

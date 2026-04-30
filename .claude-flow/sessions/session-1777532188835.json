@@ -1,0 +1,15 @@
+{
+  "id": "session-1777532188835",
+  "startedAt": "2026-04-30T06:56:28.835Z",
+  "platform": "darwin",
+  "cwd": "/Users/jean-luc1515/Desktop/1 Projects/Design Project/focus-fish",
+  "context": {},
+  "metrics": {
+    "edits": 8,
+    "commands": 0,
+    "tasks": 0,
+    "errors": 0
+  },
+  "endedAt": "2026-04-30T07:21:58.998Z",
+  "duration": 1530167
+}
