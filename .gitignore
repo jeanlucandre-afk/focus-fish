@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Claude Flow runtime data
+.claude-flow/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
